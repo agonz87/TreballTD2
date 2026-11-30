@@ -1,14 +1,14 @@
 (function(){var R=window.RUTES;if(!R||!window.L)return;var COL=['#e6007e','#6a1b9a','#1565c0','#0b7a75','#ef6c00','#2e7d32','#c0392b','#5d4037','#455a64'];
-var map=L.map('map',{scrollWheelZoom:false}).setView([42.33,8.95],10);L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',{maxZoom:15,attribution:'© OpenStreetMap, SRTM · OpenTopoMap'}).addTo(map);
-var gA=L.layerGroup(),gB=L.layerGroup(),gC=L.layerGroup(),gT=L.layerGroup(),gW=L.layerGroup(),dl={};
+var map=window.GMAP=L.map('map',{scrollWheelZoom:false}).setView([42.33,8.95],10);L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',{maxZoom:15,attribution:'© OpenStreetMap, SRTM · OpenTopoMap'}).addTo(map);
+var gAP=L.layerGroup(),gA=L.layerGroup(),gB=L.layerGroup(),gC=L.layerGroup(),gT=L.layerGroup(),gW=L.layerGroup(),dl={};
 function reg(k,l){(dl[k]=dl[k]||[]).push(l);}
-Object.keys(R.A).forEach(function(k){var l=L.polyline(R.A[k],{color:COL[k-1],weight:5,opacity:.95}).bindTooltip('Dia '+k+' · Pla A').addTo(gA);reg(k,l);});
-Object.keys(R.B).forEach(function(k){var l=L.polyline(R.B[k],{color:'#e07b24',weight:4,dashArray:'9 6'}).bindTooltip('Dia '+k+' · Pla B').addTo(gB);reg(k,l);});
-Object.keys(R.C).forEach(function(k){R.C[k].forEach(function(s){var t=s[0]==='taxi';var l=L.polyline(s[1],t?{color:'#555',weight:3,dashArray:'4 8'}:{color:'#c0392b',weight:4,dashArray:'2 7'}).bindTooltip('Dia '+k+' · Pla C · '+(t?'taxi':'a peu')).addTo(t?gT:gC);reg(k,l);});});
+Object.keys(R.AD||R.A).forEach(function(k){var l=L.polyline((R.AD||R.A)[k],{color:COL[k-1],weight:5,opacity:.95}).bindTooltip('Dia '+k+' · Pla A').addTo(gA);reg(k,l);});
+Object.keys(R.AP||{}).forEach(function(k){R.AP[k].forEach(function(ln){var l=L.polyline(ln,{color:'#2e7d32',weight:4,dashArray:'9 6'}).bindTooltip('Dia '+k+' · Pla A+').addTo(gAP);reg(k,l);});});
+Object.keys(R.C).forEach(function(k){R.C[k].forEach(function(s){var t=s[0]==='taxi';var l=L.polyline(s[1],t?{color:'#555',weight:3,dashArray:'4 8'}:{color:'#c0392b',weight:4,dashArray:'2 7'}).bindTooltip('Dia '+k+' · Pla C · '+(t?'taxi':'a peu')).addTo(t?gT:gC);});});
 R.W.forEach(function(w){L.circleMarker([w[1],w[2]],{radius:5,color:'#fff',weight:1.5,fillColor:'#0b5a5e',fillOpacity:1}).bindTooltip(w[0]+' · '+w[3]+' m').addTo(gW);});
-[gA,gB,gC,gT,gW].forEach(function(g){g.addTo(map);});
-var ids={lA:gA,lB:gB,lC:gC,lT:gT,lW:gW};Object.keys(ids).forEach(function(i){var e=document.getElementById(i);if(e)e.addEventListener('change',function(){e.checked?ids[i].addTo(map):map.removeLayer(ids[i]);});});
-var ds=document.getElementById('dsel');var all=document.createElement('button');all.textContent='Tota la ruta';all.onclick=function(){map.fitBounds(L.featureGroup(gA.getLayers()).getBounds());};ds.appendChild(all);
-for(var k=1;k<=9;k++)(function(k){var b=document.createElement('button');b.textContent='Dia '+k;b.onclick=function(){var g=L.featureGroup(dl[k]);map.fitBounds(g.getBounds(),{padding:[30,30]});};ds.appendChild(b);})(k);
+[gA,gAP,gB,gC,gT,gW].forEach(function(g){g.addTo(map);});if(window.addCov)addCov(map);
+var ids={lA:gA,lAP:gAP,lB:gB,lC:gC,lT:gT,lW:gW};Object.keys(ids).forEach(function(i){var e=document.getElementById(i);if(e)e.addEventListener('change',function(){e.checked?ids[i].addTo(map):map.removeLayer(ids[i]);});});
+var ds=document.getElementById('dsel');var go=document.createElement('a');go.className='dgo';go.style.display='none';var btns=[];var all=document.createElement('button');all.textContent='Tota la ruta';all.onclick=function(){map.fitBounds(L.featureGroup(gA.getLayers()).getBounds());go.style.display='none';btns.forEach(function(x){x.classList.remove('on');});all.classList.add('on');};ds.appendChild(all);btns.push(all);all.classList.add('on');
+for(var k=1;k<=9;k++)(function(k){var b=document.createElement('button');b.textContent='Dia '+k;b.onclick=function(){var g=L.featureGroup(dl[k]);map.fitBounds(g.getBounds(),{padding:[30,30]});btns.forEach(function(x){x.classList.remove('on');});b.classList.add('on');go.href='#d'+k;go.textContent='Detall del dia '+k+' ↓';go.style.display='inline-block';};ds.appendChild(b);btns.push(b);})(k);ds.appendChild(go);
 map.fitBounds(L.featureGroup(gA.getLayers()).getBounds());
 window.addEventListener('load',function(){map.invalidateSize();map.fitBounds(L.featureGroup(gA.getLayers()).getBounds());});map.on('focus',function(){map.scrollWheelZoom.enable();});map.on('blur',function(){map.scrollWheelZoom.disable();});})();

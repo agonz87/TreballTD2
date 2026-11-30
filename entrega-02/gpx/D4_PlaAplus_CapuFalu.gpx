@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Trescamins · GR20 Nord" xmlns="http://www.topografix.com/GPX/1/1">
+<metadata><name>Dia 4 · Pla A+ · Bocca Crucetta → Capu Falu (2.540 m)</name><desc>Pla A+ (ampliació del Pla A). Traçat calculat amb BRouter sobre dades d’OpenStreetMap i cotes EU-DEM; cims i colls amb coordenades d’OpenStreetMap. Trescamins · GR20 Nord 2027.</desc></metadata>
+<wpt lat="42.371388" lon="8.9295276"><ele>2452</ele><name>Bocca Crucetta</name></wpt>
+<wpt lat="42.3693238" lon="8.9299259"><ele>2540</ele><name>Capu Falu</name></wpt>
+<trk><name>Dia 4 · Pla A+ · Bocca Crucetta → Capu Falu (anada)</name><trkseg><trkpt lat="42.371388" lon="8.929528"><ele>2452</ele></trkpt><trkpt lat="42.371044" lon="8.929594"><ele>2467</ele></trkpt><trkpt lat="42.3707" lon="8.92966"><ele>2481</ele></trkpt><trkpt lat="42.370356" lon="8.929727"><ele>2496</ele></trkpt><trkpt lat="42.370012" lon="8.929793"><ele>2511</ele></trkpt><trkpt lat="42.369668" lon="8.92986"><ele>2525</ele></trkpt><trkpt lat="42.369324" lon="8.929926"><ele>2540</ele></trkpt></trkseg></trk>
+</gpx>
