@@ -28,6 +28,8 @@ ul{margin:.4cqw 0 0 0;padding:0;list-style:none}li{margin:.7cqw 0;padding-left:2
 .bignum{font-family:var(--serif);white-space:nowrap;font-size:8cqw;line-height:.95;font-weight:700;color:var(--g);letter-spacing:-.3cqw}.calc label{display:block;font-size:1.5cqw;color:var(--mut)}.calc input[type=range]{width:100%;accent-color:var(--g2)}.ok{color:#2e7d32}.ko{color:#c62828}
 .form{background:#fffaf1;border:.12cqw solid #d9cbb2;border-radius:0;overflow:hidden;box-shadow:none}.form .fh{display:flex;justify-content:space-between;align-items:center;background:var(--dk);color:#fff;padding:.7cqw 1.2cqw;font-weight:700;font-size:1.5cqw;letter-spacing:.1cqw}.form .fh i{font-style:normal;background:var(--y);color:#3b2f00;border-radius:2cqw;padding:.1cqw 1cqw;font-size:1.3cqw}.form table{box-shadow:none;border-radius:0}.form th{display:none}.form td{font-size:1.45cqw;padding:.6cqw 1cqw}.form td:first-child{background:var(--l);font-weight:700;width:34%}.chips{display:flex;flex-wrap:wrap;gap:.6cqw;padding:.9cqw 1cqw}.chips span{border:.12cqw solid var(--g2);border-radius:2cqw;padding:.2cqw 1cqw;font-size:1.35cqw;color:var(--g)}
 .ep td,.ep th{padding:.4cqw 1cqw;font-size:1.55cqw}.ep h2{margin-bottom:1.2cqw}
+.big td,.big th{padding:.9cqw 1.3cqw;font-size:2cqw}.big th{font-size:1.5cqw}.big td.pl{width:9%;font-family:var(--serif);font-weight:700;font-size:2.6cqw;color:var(--g2);text-align:center}
+.sm td,.sm th{padding:.38cqw .9cqw;font-size:1.5cqw}.sm th{font-size:1.3cqw}
 .bignum small{font-size:3cqw;color:var(--mut);font-weight:600;letter-spacing:0}
 table{border-collapse:collapse;width:100%;background:transparent}
 td,th{padding:.85cqw 1.2cqw;font-size:1.7cqw;text-align:left;vertical-align:top;border-bottom:.1cqw solid #d9cbb2}th{background:transparent;color:var(--g2);font-weight:700;text-transform:uppercase;letter-spacing:.12cqw;font-size:1.35cqw;border-bottom:.25cqw solid var(--dk)}td.r,th.r{text-align:right}tr.t td{background:#f3dfb8;font-weight:800}tr:last-child td{border-bottom:0}
@@ -51,78 +53,111 @@ img.fit{max-width:100%;max-height:100%;border-radius:1cqw;box-shadow:0 1cqw 3cqw
 <div id="bar"></div>
 <div id="hud"><span id="cnt"></span> · ←/→ · F pantalla completa · N guió · T temporitzador <span id="tm"></span> · <a href="index.html">Dossier</a></div>
 <div id="stage">
-
-<section class="slide photo on" data-t="1 min · Portada" style="background-image:url(img/hero.jpg)">
+<section class="slide photo on" data-t="0:30 · Portada" style="background-image:url(img/hero.jpg)">
  <img class="logo rv" src="img/logo_c.png" alt="Trescamins">
  <p class="eb rv" style="margin-top:4cqw">Escola de senderisme · Treball final</p>
  <h2 class="rv" style="font-size:9.5cqw;margin:0 0 1cqw;line-height:1">GR20 <em>Nord</em></h2>
  <p class="lead rv" style="max-width:48cqw">Una travessa pensada per a qui cuida els altres tot l’any</p>
- <div class="cols c4 rv" style="margin-top:3.4cqw;max-width:78cqw"><div class="kp"><b>9</b>etapes</div><div class="kp"><b>8 + 1</b>clients i guia</div><div class="kp"><b>1.270 €</b>tot inclòs</div><div class="kp"><b>2–11</b>setembre 2027</div></div>
- <p style="position:absolute;bottom:2.6cqw;left:5.5cqw;margin:0;color:#b6d6d3;font-size:1.5cqw;z-index:2">Albert Gonzalez Gomez · Trescamins · Guiatge de muntanya</p>
+ <div class="cols c4 rv" style="margin-top:3.4cqw;max-width:78cqw"><div class="kp"><b>92,4 km</b>9 etapes</div><div class="kp"><b>+7.025 m</b>de pujada</div><div class="kp"><b>8 + 1</b>clients i guia</div><div class="kp"><b>1.270 €</b>tot inclòs</div></div>
+ <p style="position:absolute;bottom:2.6cqw;left:5.5cqw;margin:0;color:#b6d6d3;font-size:1.5cqw;z-index:2">Albert Gonzalez Gomez · Trescamins · Guiatge de muntanya · 2–11 de setembre de 2027</p>
  <div class="cr">Foto: Rémih, CC BY-SA 4.0, Wikimedia Commons</div>
- <div class="notes" hidden>Bon dia. Soc l’Albert i us presento el GR20 Nord de Trescamins. <b>En 10 minuts</b> no us explicaré cada etapa, sinó el que fa que la travessa sigui una empresa: a qui la venem, quant costa, quins papers calen i com la donem a conèixer. Tot parteix d’una decisió: pensar primer en la persona i després en la ruta.</div>
+ <div class="notes" hidden>Bon dia. Soc l’Albert i us presento el GR20 Nord de Trescamins. <b>En 10 minuts</b> faré un recorregut pel que té una travessa guiada com a empresa: a qui la venem, com és la ruta, com la fem segura, quant costa, què cal per obrir l’empresa i com la donem a conèixer. Em centro en el que és tècnic, no en la descripció turística.</div>
 </section>
 
-<section class="slide dark" data-t="1 min · Fil conductor">
+<section class="slide dark" data-t="0:30 · Fil conductor">
  <p class="eb rv">El fil conductor</p>
  <h2 class="rv">Primer la persona. <em>Després</em> la ruta.</h2>
- <div class="fl rv" style="margin-top:3cqw"><div><b>1 · Client</b>Professionals que cuiden els altres</div><i>→</i><div><b>2 · Producte</b>Ruta oficial, 9 etapes, tot reservat</div><i>→</i><div><b>3 · Preu</b>1.270 € i agència de viatges amb garantia</div><i>→</i><div><b>4 · Seguretat</b>Guia titulat i plans per etapa</div><i>→</i><div><b>5 · Comunicació</b>«Tot reservat. Només has de caminar.»</div></div>
- <div class="notes" hidden>Si fos client, el que més valoraria és que tot encaixi. Per això he seguit un fil: client, producte, preu, seguretat i comunicació. No he triat el preu mirant la competència, ni el missatge mirant la moda: tot surt de qui és el client.</div>
+ <div class="fl rv" style="margin-top:3cqw"><div><b>1 · Client</b>Perfil de viatger i criteris d’admissió</div><i>→</i><div><b>2 · Ruta</b>Oficial, 9 etapes, tracks i punts reals</div><i>→</i><div><b>3 · Seguretat</b>Plans per etapa, llindars i emergències</div><i>→</i><div><b>4 · Empresa</b>Preu, tràmits i normativa</div><i>→</i><div><b>5 · Comunicació</b>Màrqueting i avaluació</div></div>
+ <p class="lead rv" style="margin-top:4cqw;max-width:74cqw;color:#d6ecea">La travessa s’ha dissenyat perquè cada peça es validi amb les altres: el perfil limita la ruta, la ruta fixa el preu i el preu condiciona el grup.</p>
+ <div class="notes" hidden>El treball no és una llista de documents sinó una cadena. El perfil del client determina la data i el nivell; la ruta oficial fixa els temps, els refugis i els costos; els costos fixen el preu i el mínim de clients; i tot això es valida amb la seguretat i s’avalua al final.</div>
 </section>
 
-<section class="slide" data-t="1 min · El client">
+<section class="slide" data-t="0:45 · El client">
  <p class="eb rv">01 · El client</p>
  <h2 class="rv">Qui <em>cuida els altres</em> tot l’any</h2>
- <div class="cols" style="grid-template-columns:1.15fr 1fr;gap:3cqw">
-  <div class="rv"><p class="lead"><b>Personal sanitari</b> (perfil principal) i <b>professorat universitari</b> amb marge a principis de setembre (secundari), de 30 a 55 anys, amb experiència en trekking de diversos dies.</p>
-  <ul><li>Decideixen per als altres: a la muntanya volen que ho resolgui algú més.</li><li>Cultura de protocol: valoren titulació, plans i assegurança.</li><li>Poc temps: no poden passar setmanes buscant refugis.</li><li>Es fien dels companys i decideixen 4–8 mesos abans.</li></ul></div>
-  <div class="rv"><div class="box"><h3>Núria, 41 · infermera</h3>Vol el GR20 però no té temps de reservar refugis.</div><div class="box" style="margin-top:1.3cqw"><h3>Pau, 47 · metge de família</h3>Per un cop vol no haver de decidir.</div><div class="box" style="margin-top:1.3cqw"><h3>Elena, 39 · professora universitària</h3>Perfil secundari. Viatja sola i aquest any té marge abans de la docència.</div></div></div>
- <div class="notes" hidden>El perfil és molt concret. Núria, Pau i Elena no volen un viatge barat; volen <b>un viatge resolt</b>. Els arguments que a altres clients els semblen lletra petita (titulació, assegurança, garantia d’insolvència) per a aquest perfil són arguments de venda. I setembre els pot encaixar: la sanitat reparteix vacances per torns durant tot l’any. El professorat universitari és el perfil secundari: les vacances són a l’agost i a principis de setembre només hi pot anar qui tingui marge, sobretot qui fa recerca.</div>
+ <div class="cols" style="grid-template-columns:1.1fr 1fr;gap:3cqw">
+  <div class="rv"><p class="lead" style="font-size:2.1cqw"><b>Perfil principal:</b> personal sanitari. <b>Secundari:</b> professorat universitari amb marge a principis de setembre. De 30 a 55 anys, <b>de Catalunya</b>.</p>
+  <ul><li><b>Experiència:</b> trekking de diversos dies (Camí dels Cavalls o similar).</li><li><b>Condició:</b> 5–7 h al dia durant 9 dies, motxilla de 7–9 kg, baixades de fins a 1.200 m.</li><li><b>Terreny:</b> accepta cadenes, pedra solta i trams exposats (dies 3, 4 i 7).</li><li><b>Decideix</b> 4–8 mesos abans i es fia dels companys.</li></ul></div>
+  <div class="rv"><div class="box"><h3>Criteris d’exclusió</h3>Vertigen o por intensa a l’alçada · patologia no controlada · lesió recent · no tenir el material obligatori · no mantenir el ritme del grup en una prova o a la videotrucada.</div>
+  <div class="box" style="margin-top:1.3cqw"><h3>Barreres i resposta</h3>«És massa dur?» → jornada màxima de 7 h 35 i ritme del més lent.<br>«I si em lesiono?» → assegurança d’accidents i rescat inclosa.<br>«I si no es fa el grup?» → mínim de 5 i reemborsament.</div></div></div>
+ <div class="notes" hidden>El client també està localitzat: viu i treballa a Catalunya, on hi ha l’empresa, la llengua de comunicació, els col·legis professionals, els hospitals, els campus i el vol del guia des de Barcelona. El perfil és concret perquè condiciona decisions tècniques: el nivell d’exigència, els criteris d’admissió i els d’exclusió, i fins i tot el missatge. Per a aquest client, la titulació, l’assegurança i el protocol són arguments de venda. La informació mèdica es recull en un formulari confidencial i es tracta segons el RGPD.</div>
 </section>
 
-<section class="slide" data-t="1 min · El producte">
- <p class="eb rv">02 · El producte</p>
- <h2 class="rv">La ruta oficial, <em>sencera</em></h2>
- <div class="cols" style="grid-template-columns:38% 1fr;gap:3cqw;align-items:start">
+<section class="slide" data-t="0:30 · La ruta">
+ <p class="eb rv">02 · La ruta</p>
+ <h2 class="rv">Ruta oficial <em>sencera</em>, de Calenzana a Vizzavona</h2>
+ <div class="cols" style="grid-template-columns:30% 1fr;gap:2.4cqw;align-items:start">
   <img class="fit rv" src="img/map_all_c.png" alt="Mapa del GR20 Nord">
-  <div class="rv"><div class="cols c3"><div class="kp"><b>92,4</b>km</div><div class="kp"><b>+7.025</b>m de pujada</div><div class="kp"><b>2.607</b>m, punt més alt</div></div>
-  <ul style="margin-top:1.6cqw"><li>9 etapes, cap superior a 7 h 05 de marxa.</li><li>Nit en refugis del Parc, gîte i una nit en tenda.</li><li>Grup de 5 a 8 persones amb un guia titulat.</li><li>Refugis, menjars, taxi i assegurança inclosos.</li><li>Català i castellà: cap competidor ho ofereix.</li></ul></div></div>
- <div class="notes" hidden>La ruta és l’oficial, sense dreceres. Són 92 km i 7.000 m de pujada en 9 etapes. El client no ha de reservar res: ho fem nosaltres. I hi ha un detall que em va sorprendre del mercat: tota la competència és francesa o anglòfona, i ningú ofereix guiatge en català.</div>
+  <div class="rv"><div class="cols c4" style="gap:1.2cqw"><div class="kp"><b>92,4</b>km</div><div class="kp"><b>+7.025</b>m pujada</div><div class="kp"><b>–6.355</b>m baixada</div><div class="kp"><b>55 h 35</b>de marxa</div></div>
+  
+  <ul style="margin-top:1.6cqw"><li>9 etapes oficials amb nit en refugi; punt més alt: <b>Pointe des Éboulis (2.607 m)</b>.</li><li><b>Progressió:</b> adaptació (dia 0) · consolidació (dies 2–3) · repte (dia 4) · autonomia (dia 6) · repte tècnic (dia 7) · recuperació (dia 8) · tancament (dia 9).</li><li>Cap jornada supera les <b>7 h 35</b> de marxa.</li></ul></div></div>
+ <div class="notes" hidden>No m’hi alliberaré: són 92,4 quilòmetres, 7.000 metres de pujada i nou etapes oficials. El que importa és la progressió: dos dies per consolidar la tècnica abans del repte del dia 4, un dia d’autonomia, un repte tècnic i un dia de recuperació. Cap jornada passa de 7 hores i 35 minuts.</div>
 </section>
 
-<section class="slide" data-t="1,5 min · Preu i pressupost">
- <p class="eb rv">03 · Pressupost</p>
- <h2 class="rv">El preu surt del <em>cost</em>, no de la competència</h2>
+<section class="slide" data-t="1:00 · Seguretat i decisió">
+ <p class="eb rv">03 · Seguretat</p>
+ <h2 class="rv">Decidir amb <em>llindars</em>, no a ull</h2>
+ <div class="cols" style="grid-template-columns:1fr 1.5fr;gap:3cqw;align-items:start">
+  <div class="rv">
+   <h3 style="font-size:2.3cqw">Quatre plans per etapa</h3>
+   <table class="big"><tr><td class="pl">A</td><td>Ruta oficial</td></tr><tr><td class="pl">A+</td><td>Cims opcionals</td></tr><tr><td class="pl">B</td><td>Mateix destí, hora de sortida segons la previsió</td></tr><tr><td class="pl">C</td><td>Força major: sortida amb taxi</td></tr></table>
+  </div>
+  <div class="rv">
+   <h3 style="font-size:2.3cqw">Quan canviem de pla</h3>
+   <table class="big"><tr><th>Condició</th><th>Llindar</th><th>Decisió</th></tr>
+   <tr><td>Tempesta</td><td>Tro a menys de 30 s</td><td>Fora de crestes</td></tr>
+   <tr><td>Visibilitat</td><td>Menys de 50 m</td><td>No es continua</td></tr>
+   <tr><td>Vent</td><td>Més de 60 km/h</td><td>No es creua la cresta</td></tr>
+   <tr><td>Estat del grup</td><td>Hipotèrmia o esgotament</td><td>Es para; rescat si cal</td></tr></table>
+  </div></div>
+ <div class="box rv" style="margin-top:2.2cqw;font-size:2cqw"><b>Emergència:</b> 112 i PGHM Còrsega · inReach només sense cobertura · <b>mai es deixa un client sol</b>.</div>
+ <div class="notes" hidden>La part que més em preocupa és la decisió en ruta, i per això no decideixo «a ull»: tinc llindars escrits. Si el tro és a menys de 30 segons, no pujo a una cresta. Amb menys de 50 metres de visibilitat en un tram exposat, no continuo. Amb més de 60 quilòmetres per hora de vent no creuo la cresta. A cada etapa hi ha un pla A, un A+ amb cims opcionals, un B que és el mateix destí ajustant l’hora de sortida a la previsió, i un C només per força major. A més hi ha llindars de pluja, calor i ritme al dossier del guia. L’emergència és el 112 i la gendarmeria de muntanya (+33 4 95 24 24 00); el sistema de satèl·lit només si no hi ha cobertura. I mai no deixo un client sol.</div>
+</section>
+
+<section class="slide" data-t="0:35 · Logística">
+ <p class="eb rv">03 · Logística i material</p>
+ <h2 class="rv">Tot <em>reservat</em> abans de sortir</h2>
+ <div class="cols c3" style="gap:2.4cqw">
+  <div class="box rv" style="font-size:2.6cqw"><h3 style="font-size:3.2cqw">Allotjament</h3>Gîte, tenda del Parc i <b>6 refugis</b>. Reserva centralitzada.</div>
+  <div class="box rv" style="font-size:2.6cqw"><h3 style="font-size:3.2cqw">Transport</h3><b>2 taxis</b> Calvi → Calenzana per a 9 persones. Tornada en tren.</div>
+  <div class="box rv" style="font-size:2.6cqw"><h3 style="font-size:3.2cqw">El guia porta</h3><b>Corda de 30 m</b>, farmaciola, GPS, ràdio i inReach.</div></div>
+ <div class="box rv" style="margin-top:3cqw;font-size:2.5cqw"><b>Normes del Parc:</b> reserva obligatòria · foc prohibit fins al 30/9 · bivac prohibit · sortida de Calenzana abans de les 11:00.</div>
+ <div class="notes" hidden>La logística és el que el client no ha de veure. Reservo i pago els refugis, el taxi d’arribada i l’assegurança. Són dos taxis per a nou persones. La corda de 30 metres la porta només el guia, per assegurar un pas puntual o fer una maniobra bàsica de socors; qualsevol cosa més complexa es deixa al rescat. I per norma del Parc no es pot sortir de Calenzana després de les 11:00, una restricció que condiciona l’horari del dia 1.</div>
+</section>
+
+<section class="slide" data-t="1:00 · Pressupost">
+ <p class="eb rv">04 · Pressupost</p>
+ <h2 class="rv" style="font-size:3.3cqw;margin-bottom:1.2cqw">El preu surt del <em>cost</em>, no de la competència</h2>
  <div class="cols" style="grid-template-columns:.9fr 1.1fr 1fr;gap:2.4cqw;align-items:start">
   <div class="rv calc"><div class="bignum"><span id="pp">1.270</span><small> €</small></div><p style="margin:.4cqw 0 1cqw;color:var(--mut)">per persona, tot inclòs (competència: 1.320–1.370 €)</p>
    <label>Clients: <b id="pn">8</b></label><input type="range" id="sn" min="4" max="10" value="8">
    <label style="margin-top:1cqw">Preu per client: <b id="pv">1.270 €</b></label><input type="range" id="sp" min="1000" max="1600" step="10" value="1270"></div>
   <table class="rv"><tr><th colspan="2"><span id="tn">8</span> clients · <span id="tg">1 guia</span></th></tr><tr><td>Ingressos (IVA inclòs)</td><td class="r" id="t1">10.160 €</td></tr><tr><td>IVA (agències de viatges)</td><td class="r" id="t2">–866 €</td></tr><tr><td>Costos de la sortida</td><td class="r" id="t3">–7.692 €</td></tr><tr class="t"><td>Benefici abans d’IRPF</td><td class="r" id="t4">1.602 €</td></tr><tr><td>Net (reservant el 30 %)</td><td class="r" id="t5">1.121 €</td></tr></table>
   <table class="rv"><tr><th>Clients</th><th class="r">Benefici</th></tr><tbody id="tsens"></tbody></table></div>
- <div class="box rv" style="margin-top:2cqw;font-size:1.6cqw"><b>Benefici objectiu:</b> 1.650 € per sortida de 10 dies (≈ 165 € al dia), abans d’IRPF. És la retribució que vull pel meu treball; el preu es calcula perquè quedi aquest benefici. Un 60 % del cost és allotjament i menjars dels clients. <a href="docs/GR20_Nord_Estudi_de_viabilitat.xlsx" target="_blank" rel="noopener" style="color:var(--g2);font-weight:700">Obre l’Excel de viabilitat →</a></div>
- <div class="notes" hidden>Calculo el preu a partir del cost de la sortida i d’un benefici objectiu de 165 € al dia. El resultat és 1.270 € amb 8 clients, per sota del mercat. Amb 4 clients perdo 330 €; amb 5 ja guanyo, i per això el contracte fixa un mínim de 5. Amb 9 caldria un segon guia, així que el límit és 8. <b>Aquí puc mostrar-ho en directe:</b> moc el control de clients i es veu que amb 4 perdo i amb 5 ja guanyo; moc el preu i es veu què passa si pujo fins al preu de la competència. <b>Ho dic amb honestedat:</b> el marge és ajustat, uns 112 € nets al dia, i algunes xifres (caució, assegurances) són estimacions fins a tenir pressupost.</div>
+ <div class="box rv" style="margin-top:1.4cqw;font-size:1.5cqw"><b>Costos (8 clients, 7.692 €):</b> allotjament i menjars 4.641 € (60 %) · assegurança d’accidents 480 € · caució d’agència 450 € · vol i transport del guia 599 € · altres 1.522 € (guia, quotes anuals, material, imprevistos). <b>Benefici objectiu:</b> 1.650 € per 10 dies (≈ 165 €/dia). <a href="docs/GR20_Nord_Estudi_de_viabilitat.xlsx" target="_blank" rel="noopener" style="color:var(--g2);font-weight:700">Excel →</a></div>
+ <div class="notes" hidden>Calculo el preu a partir del cost i d’un benefici objectiu de 165 euros al dia. El 60 % del cost és allotjament i menjars. Com que som agència de viatges, l’IVA és el règim especial. <b>Moc el control de clients:</b> amb 4 perdo 330 euros; amb 5 ja guanyo, i per això el contracte fixa un mínim de 5. Amb 9 caldria un segon guia i el resultat seria negatiu, així que el límit és 8. El marge és ajustat, uns 112 euros nets al dia, i algunes xifres, com la caució, són estimacions fins a tenir pressupost.</div>
 </section>
 
-<section class="slide" data-t="1 min · Empresa i tràmits">
- <p class="eb rv">04 · L’empresa</p>
+<section class="slide" data-t="0:40 · Empresa i tràmits">
+ <p class="eb rv">05 · L’empresa</p>
  <h2 class="rv">Què cal tenir <em>abans de cobrar</em></h2>
  <div class="cols" style="grid-template-columns:1.25fr 1fr;gap:2.4cqw;align-items:start">
- <table class="rv"><tr><th style="width:6%">#</th><th>Tràmit</th><th>Quan</th></tr>
- <tr><td>1</td><td><b>ROPEC</b> · Generalitat (8461)</td><td>El primer: 3 mesos</td></tr>
+ <table class="sm rv"><tr><th style="width:6%">#</th><th>Tràmit</th><th>Quan</th></tr>
+ <tr><td>1</td><td><b>ROPEC</b> · Generalitat (8461), gratuït</td><td>El primer: 3 mesos</td></tr>
  <tr><td>2</td><td><b>Alta a Hisenda</b> (036) i epígrafs IAE</td><td>Abans d’iniciar</td></tr>
  <tr><td>3</td><td><b>Alta d’autònom</b> (RETA)</td><td>Abans d’iniciar</td></tr>
  <tr><td>4</td><td><b>Agència de viatges</b> + caució (21101)</td><td>Abans del 1r contracte</td></tr>
  <tr><td>5</td><td><b>Declaració prèvia a França</b> (en francès)</td><td>3 mesos abans</td></tr>
  <tr><td>6</td><td><b>AEGM, UIMLA i RC</b></td><td>Abans del tràmit 5</td></tr></table>
  <div class="rv form"><div class="fh"><span>ANNEX A · ROPEC</span><i>Preparat</i></div>
-  <table><tr><td>Sol·licitant</td><td>Albert Gonzalez Gomez</td></tr><tr><td>Perfil</td><td>Monitor/a esportiu/va (guia de muntanya)</td></tr><tr><td>Titulació</td><td>Tècnic Esportiu en Mitja Muntanya</td></tr><tr><td>Modalitat</td><td>Autònom · Trescamins</td></tr><tr><td>RC</td><td>Pòlissa 0000/2027</td></tr><tr><td>Taxa · Presentació</td><td>Gratuït · en línia, amb signatura digital</td></tr></table>
+  <table><tr><td>Sol·licitant</td><td>Albert Gonzalez Gomez</td></tr><tr><td>Perfil</td><td>Monitor/a esportiu/va (guia de muntanya)</td></tr><tr><td>Titulació</td><td>Tècnic Esportiu en Mitja Muntanya</td></tr><tr><td>Modalitat</td><td>Autònom · Trescamins</td></tr><tr><td>RC</td><td>Pòlissa 0000/2027</td></tr><tr><td>Presentació</td><td>En línia, amb signatura digital</td></tr></table>
   <div class="chips"><span>036 Hisenda</span><span>RETA</span><span>Caució</span><span>Déclaration (FR)</span></div></div></div>
- <div class="box rv" style="margin-top:1.6cqw;font-size:1.6cqw"><b>Calendari:</b> ROPEC al gener · alta censal i autònom al febrer–març · declaració a França al maig–juny. Tots els formularis són a l’annex, ja preparats (dades simulades). <a href="docs/Annexos_tramits_i_formularis_GR20_Nord.pdf" target="_blank" rel="noopener" style="color:var(--g2);font-weight:700">Obre l’annex →</a> · <a href="docs/Contracte_viatge_combinat_GR20_Nord.pdf" target="_blank" rel="noopener" style="color:var(--g2);font-weight:700">Contracte →</a></div>
- <div class="notes" hidden>Aquí hi ha dues coses que no esperava. Primera: com que vendem el viatge sencer, som <b>agència de viatges</b>, i cal una assegurança de caució que garanteixi els diners dels clients si fallo. Segona: no existeix cap epígraf d’Hisenda propi de muntanya, així que em dono d’alta en tots els que encaixen. Aquí veieu un dels formularis, l’annex del ROPEC, ja preparat amb les dades (simulades). I per guiar a Còrsega cal una declaració prèvia a França amb un dossier en francès, almenys 3 mesos abans.</div>
+ <div class="box rv" style="margin-top:1.4cqw;font-size:1.55cqw"><b>Calendari 2027:</b> ROPEC al gener · alta censal i autònom al febrer–març · declaració a França al maig–juny. <a href="docs/Annexos_tramits_i_formularis_GR20_Nord.pdf" target="_blank" rel="noopener" style="color:var(--g2);font-weight:700">Annex de formularis →</a> · <a href="docs/Contracte_viatge_combinat_GR20_Nord.pdf" target="_blank" rel="noopener" style="color:var(--g2);font-weight:700">Contracte →</a></div>
+ <div class="notes" hidden>Dues coses que no esperava. Primera: com que vendem el viatge sencer som <b>agència de viatges</b>, i cal una assegurança de caució que garanteixi els diners dels clients si jo fallo. Segona: no hi ha cap epígraf d’Hisenda propi de muntanya. I per guiar a Còrsega cal una declaració prèvia a França amb un dossier en francès, almenys 3 mesos abans. Aquí veieu l’annex del ROPEC preparat; tots els formularis són a l’annex, amb dades simulades.</div>
 </section>
 
-<section class="slide ep" data-t="0,5 min · Epígrafs">
- <p class="eb rv">04 · L’empresa · Alta a Hisenda</p>
+<section class="slide ep" data-t="0:30 · Epígrafs">
+ <p class="eb rv">05 · L’empresa · Alta a Hisenda</p>
  <h2 class="rv">Els <em>epígrafs</em> en què em dono d’alta</h2>
  <table class="rv"><tr><th style="width:19%">Activitat</th><th style="width:11%">Epígraf IAE</th><th>Nom de l’epígraf</th><th style="width:16%">CNAE</th></tr>
  <tr><td rowspan="2"><b>Viatge combinat</b><br>(agència de viatges)</td><td><b>755.2</b></td><td>Serveis prestats al públic per les agències de viatges</td><td rowspan="2">79.12</td></tr>
@@ -133,52 +168,74 @@ img.fit{max-width:100%;max-height:100%;border-radius:1cqw;box-shadow:0 1cqw 3cqw
  <tr><td><b>826</b></td><td>Personal docent d’ensenyances diverses, com educació física i esports</td><td>—</td></tr>
  <tr><td><b>049</b> (secció 3)</td><td>Professionals relacionats amb l’esport</td><td>—</td></tr></table>
  <div class="box rv" style="margin-top:1.2cqw;font-size:1.5cqw"><b>Per què tants?</b> No hi ha cap epígraf propi de muntanya (l’antic de guies ja no existeix): em dono d’alta en tots els que encaixen. <b>IVA:</b> règim d’agències de viatges · <b>IRPF:</b> estimació directa simplificada.</div>
- <div class="notes" hidden>Aquí és on es veu el que deia abans: no hi ha un epígraf de muntanya, així que em dono d’alta en tres grups. Primer, <b>755.2</b>, perquè venc viatges combinats. Segon, <b>882 i 883</b>, de guiatge a l’aire lliure. I tercer, <b>967.2, 826 i el grup 049</b>, per a la formació i les dinàmiques amb els clients. L’IAE no es paga com a persona física, però cal declarar-lo a l’alta (model 036).</div>
+ <div class="notes" hidden>No hi ha un epígraf de muntanya, així que em dono d’alta en tres grups. Primer, 755.2, perquè venc viatges combinats. Segon, 882 i 883, de guiatge a l’aire lliure. I tercer, 967.2, 826 i el grup 049, per a la formació i les dinàmiques amb els clients. L’IAE no es paga com a persona física, però cal declarar-lo a l’alta, amb el model 036.</div>
 </section>
 
-<section class="slide dark" data-t="0,5 min · Normativa">
+<section class="slide dark" data-t="0:25 · Normativa">
  <p class="eb rv">05 · Normativa</p>
  <h2 class="rv">Què ens <em>obliga</em></h2>
- <div class="cols c2"><div class="box rv"><h3 style="color:var(--y)">Viatges combinats</h3>RDL 1/2007: informació precontractual, contracte, cancel·lació i garantia d’insolvència. Ho cobreix el contracte i la caució.</div>
+ <div class="cols c2"><div class="box rv"><h3 style="color:var(--y)">Viatges combinats</h3>RDL 1/2007 (art. 153–155): informació precontractual, contracte escrit, escala de cancel·lació i garantia d’insolvència (caució).</div>
  <div class="box rv"><h3 style="color:var(--y)">Exercici professional</h3>Titulació i ROPEC. Sense ROPEC, cobrar per guiar és una infracció greu (fins a 6.000 €).</div>
- <div class="box rv"><h3 style="color:var(--y)">Parc Natural de Còrsega</h3>Reserva obligatòria de nits, foc prohibit fins al 30 de setembre, bivac prohibit i sortida de Calenzana abans de les 11:00.</div>
- <div class="box rv"><h3 style="color:var(--y)">Dades personals</h3>RGPD: el formulari mèdic només el veuen el guia i l’oficina, i s’esborra després del viatge.</div></div>
- <div class="notes" hidden>Quatre blocs: el viatge combinat, l’exercici professional, les normes del Parc i les dades de salut. Cada un té una resposta concreta al contracte i a la fitxa del client.</div>
+ <div class="box rv"><h3 style="color:var(--y)">Còrsega i França</h3>Declaració prèvia, dossier en francès, RC i carnet UIMLA. Normes del Parc: reserva, foc i bivac.</div>
+ <div class="box rv"><h3 style="color:var(--y)">Dades personals</h3>RGPD: el formulari mèdic només el veuen el guia i l’oficina i s’esborra després del viatge.</div></div>
+ <div class="notes" hidden>Quatre blocs: el viatge combinat, l’exercici professional, França i el Parc, i les dades de salut. Cadascun té una resposta concreta al contracte, a la fitxa del client o al procediment.</div>
 </section>
 
-<section class="slide" data-t="1 min · DAFO">
+<section class="slide" data-t="0:40 · Contracte i condicions">
+ <p class="eb rv">05 · Contracte i condicions</p>
+ <h2 class="rv">El que el client <em>signa</em></h2>
+ <div class="cols" style="grid-template-columns:1fr 1.15fr;gap:2.4cqw;align-items:start">
+  <div class="rv"><div class="box"><h3>Preu i pagament</h3><b>1.270 €</b> per persona, IVA inclòs. <b>30 %</b> en reservar (381 €) i el <b>70 %</b> (889 €) com a màxim el 3 d’agost de 2027. Transferència o targeta.</div>
+  <div class="box" style="margin-top:1.2cqw"><h3>Mínim i garanties</h3>Mínim de <b>5 persones</b>: si no s’arriba, es cancel·la 30 dies abans amb reemborsament íntegre. Revisió de preu màxima del 8 % amb 20 dies d’avís. RC professional, assegurança d’accidents i rescat i <b>garantia d’insolvència</b> (caució).</div></div>
+  <div class="rv"><table class="sm"><tr><th>Cancel·lació del client</th><th class="r">Penalització</th></tr>
+  <tr><td>Més de 60 dies abans</td><td class="r">60 € per persona</td></tr><tr><td>60 a 31 dies</td><td class="r">15 %</td></tr><tr><td>30 a 21 dies</td><td class="r">35 %</td></tr><tr><td>20 a 14 dies</td><td class="r">50 %</td></tr><tr><td>13 a 7 dies</td><td class="r">75 %</td></tr><tr class="t"><td>Menys de 7 dies o no presentació</td><td class="r">100 %</td></tr></table>
+  <p style="margin:1cqw 0 0;font-size:1.5cqw;color:var(--mut)">El client pot cedir la plaça fins a 7 dies abans. Es recomana assegurança de cancel·lació (4–6 %), no inclosa. <a href="docs/Contracte_viatge_combinat_GR20_Nord.pdf" target="_blank" rel="noopener" style="color:var(--g2);font-weight:700">Contracte →</a></p></div></div>
+ <div class="notes" hidden>El contracte és on la normativa es fa concreta. El pagament és en dos terminis, 30 % i 70 %. El mínim de 5 persones el posa el punt d’equilibri del pressupost. L’escala de cancel·lació va del 60 euros per persona, si s’avisa amb més de 60 dies, fins al 100 % amb menys d’una setmana. I la garantia d’insolvència protegeix els diners del client si jo faig fallida.</div>
+</section>
+
+<section class="slide" data-t="0:45 · DAFO">
  <p class="eb rv">06 · DAFO</p>
  <h2 class="rv">Una travessa, <em>un perfil</em></h2>
  <div class="da rv"><div class="d"><h3>Debilitats</h3><ul><li>Empresa nova, sense ressenyes</li><li>Un sol guia: màxim 8 clients</li><li>Marge ajustat (≈ 112 €/dia)</li><li>Costos i tràmits de partida</li></ul></div>
- <div class="f"><h3>Fortaleses</h3><ul><li>Guia titulat, ROPEC i UIMLA</li><li>Ruta oficial, jornades ≤ 7 h 05</li><li>Preu tot inclòs per sota del mercat</li><li>Català i castellà</li></ul></div>
+ <div class="f"><h3>Fortaleses</h3><ul><li>Guia titulat, ROPEC i UIMLA</li><li>Ruta oficial, jornades ≤ 7 h 35</li><li>Preu tot inclòs per sota del mercat</li><li>Català i castellà</li></ul></div>
  <div class="a"><h3>Amenaces</h3><ul><li>Operadors grans amb sortides setmanals</li><li>Refugis saturats i normes del Parc</li><li>Tempestes i risc d’incendi</li><li>Vacances per torns i calendari acadèmic</li></ul></div>
  <div class="o"><h3>Oportunitats</h3><ul><li>El GR20 és un reclam internacional</li><li>«Que t’ho organitzin tot» val més</li><li>Col·legis professionals i campus</li><li>Fidelització: GR20 Sud i més travesses</li></ul></div></div>
- <div class="notes" hidden>El DAFO no és d’una travessa qualsevol, sinó d’aquesta travessa per a aquest perfil. Les fortaleses (guia titulat, tot reservat) són justament el que aquest client valora. I les debilitats les ataco amb mesures concretes: mínim de 5, pagament en dos terminis, assegurances, i guanyar ressenyes amb una primera edició petita.</div>
+ <div class="notes" hidden>El DAFO és d’aquesta travessa per a aquest perfil. Les fortaleses, el guia titulat i el tot reservat, són el que aquest client valora. Les debilitats les ataco amb mesures concretes: mínim de 5, pagament en dos terminis, assegurances i guanyar ressenyes amb una primera edició petita.</div>
 </section>
 
-<section class="slide" data-t="1,5 min · Màrqueting">
+<section class="slide" data-t="0:55 · Màrqueting">
  <p class="eb rv">07 · Màrqueting i publicitat</p>
- <div class="q rv" style="margin:1cqw 0 3cqw">Tu cuides els altres tot l’any. Aquesta setmana deixa que ens n’ocupem nosaltres.</div>
- <div class="cols c3"><div class="box rv"><h3>On els trobem</h3><ul><li>Col·legis d’infermeria i medicina</li><li>Equips d’hospital i CAP</li><li>Campus universitaris</li><li>Botigues i rocòdroms</li></ul></div>
- <div class="box rv"><h3>Què fem</h3><ul><li>Instagram: story cada 2 setmanes, post cada setmana</li><li>Web amb contracte i preu</li><li>Flyers a botigues</li><li>Anuncis segmentats</li></ul></div>
- <div class="box rv"><h3>Xifres</h3><ul><li>Publicitat: 100 € per sortida</li><li>≈ 12,5 € per client</li><li>32 consultes → 8 inscripcions</li><li>5 ressenyes públiques</li></ul></div></div>
- <div class="notes" hidden>El missatge parla al que són, no al que fan: «tu cuides els altres». Els canals són els que ja fan servir: els col·legis professionals, els grups d’hospital, els campus. La publicitat de pagament és petita: 150 € d’anuncis segmentats a Instagram. Amb 100 € de publicitat per sortida, cada client em costa uns 12 € de captació. El gran motor és la recomanació entre companys.</div>
+ <div class="q rv" style="margin:.6cqw 0 1.6cqw;font-size:2.7cqw">Tu cuides els altres tot l’any. Aquesta setmana deixa que ens n’ocupem nosaltres.</div>
+ <div class="cols" style="grid-template-columns:1.55fr 1fr;gap:2.6cqw;align-items:start">
+ <div>
+ <div class="box rv" style="font-size:1.8cqw"><h3>On els trobem</h3>Col·legis d’infermeria i de medicina de Catalunya · hospitals i CAP · campus catalans (UB, UAB, UPF, UPC, UdG, URV, UdL) · botigues i rocòdroms.</div>
+ <div class="box rv" style="font-size:1.8cqw;margin-top:1.3cqw"><h3>Què fem</h3>Instagram (story cada 2 setmanes, post cada setmana) · web amb contracte i preu · flyers a botigues · <b>anuncis a Instagram segmentats a Catalunya (150 € de 300 €/any)</b> · xerrades.</div>
+ <div class="box rv" style="font-size:1.8cqw;margin-top:1.3cqw"><h3>Embut i objectius</h3><b>32 consultes → 8 inscripcions</b> (conversió ≥ 25 %) · publicitat de 100 € per sortida, uns <b>12,5 € per client</b> · 5 ressenyes públiques · satisfacció ≥ 4,3/5.</div>
+ </div>
+ <div class="rv" style="display:flex;gap:1.2cqw;justify-content:center;align-items:flex-start"><img class="fit" src="img/flyer_gr20.png" alt="Flyer" style="width:49%;max-height:38cqw;object-fit:contain"><img class="fit" src="img/story_gr20.png" alt="Story" style="width:49%;max-height:38cqw;object-fit:contain"></div></div>
+ <div class="notes" hidden>El missatge parla al que són, no al que fan. Els canals són els que ja fan servir: col·legis professionals, grups d’hospital, campus. La publicitat de pagament és petita: 150 euros d’anuncis segmentats a Instagram dels 300 de l’any. Amb 100 euros de publicitat per sortida, cada client em costa uns 12 euros de captació, i necessito unes 32 consultes per arribar a 8 inscripcions. A la dreta, el flyer i la story, que porten a la web.</div>
 </section>
 
-<section class="slide dark" data-t="0,5 min · Peces">
- <p class="eb rv">08 · Peces</p>
- <h2 class="rv">Flyer i story, que porten a la <em>web</em></h2>
- <div class="cols" style="grid-template-columns:1fr 1fr 1.1fr;height:66%;align-items:center;justify-items:center;gap:3cqw"><img class="fit rv" src="img/flyer_gr20.png" alt="Flyer" style="max-height:100%"><img class="fit rv" src="img/story_gr20.png" alt="Story" style="max-height:100%"><div class="rv"><p class="lead">Dissenyades amb HTML i CSS.</p><ul><li>Nom, dates, missatge i imatge</li><li>Preu i crida a l’acció</li><li>La web és la peça central</li></ul></div></div>
- <div class="notes" hidden>Aquí tenim el flyer per a botigues i rocòdroms, i la story d’Instagram. Totes dues porten a la web, on hi ha el programa, el preu i el contracte.</div>
+<section class="slide" data-t="0:40 · Metodologia i avaluació">
+ <p class="eb rv">08 · Metodologia i avaluació</p>
+ <h2 class="rv">Un cicle que <em>es tanca</em></h2>
+ <div class="fl rv" style="margin-top:.6cqw"><div style="background:#fffaf1;color:var(--ink);border-top-color:var(--g2)"><b style="color:var(--g2)">Planificar</b>Fitxa, dossier del guia, anàlisi del grup i plans</div><i style="color:var(--g2)">→</i><div style="background:#fffaf1;color:var(--ink);border-top-color:var(--g2)"><b style="color:var(--g2)">Executar</b>Briefing, marxa, dinar i decisions cada dia</div><i style="color:var(--g2)">→</i><div style="background:#fffaf1;color:var(--ink);border-top-color:var(--g2)"><b style="color:var(--g2)">Comprovar</b>Checklist diari, enquesta i indicadors</div><i style="color:var(--g2)">→</i><div style="background:#fffaf1;color:var(--ink);border-top-color:var(--g2)"><b style="color:var(--g2)">Actuar</b>Millora per al dia següent i informe final</div></div>
+ <table class="sm rv" style="margin-top:1.8cqw"><tr><th>Moment</th><th>Instrument</th><th>Qui</th></tr>
+ <tr><td>Inicial</td><td>Formulari previ i videotrucada 15 dies abans</td><td>Client i guia</td></tr>
+ <tr><td>Contínua</td><td>Checklist diari del guia</td><td>Guia</td></tr>
+ <tr><td>Final</td><td>Enquesta anònima (≥ 4,3/5) i autoavaluació</td><td>Clients i guia</td></tr>
+ <tr><td>Tancament</td><td>Informe final i pla de millora</td><td>Guia</td></tr></table>
+ <p class="rv" style="margin:1.2cqw 0 0;font-size:1.55cqw;color:var(--mut)"><b>Dinàmiques:</b> «Mapa de l’expedició» (dia 0) · «El taller del refugi» (dia 3 o 8, o per meteorologia) · «Guies per un tram» (dia 6, sense exposició).</p>
+ <div class="notes" hidden>L’avaluació no és al final: és un cicle. Planifico amb la fitxa i el dossier, executo cada dia amb un briefing i un checklist, comprovo amb l’enquesta i els indicadors, i actuo amb una millora per al dia següent i un informe final. Les tres dinàmiques de grup estan lligades a l’objectiu formatiu: presentar-se i pactar normes el dia 0, preparar l’etapa al refugi, i guiar el grup un tram el dia 6.</div>
 </section>
 
-<section class="slide" data-t="1 min · Aprenentatges">
+<section class="slide" data-t="0:40 · Què m’emporto">
  <p class="eb rv">09 · Què m’emporto</p>
  <h2 class="rv">Tres preguntes, <em>tres respostes</em></h2>
  <div class="cols c3"><div class="box rv"><h3>Què m’ha sorprès</h3><ul><li>Cap operador guia en català</li><li>Som agència de viatges: caució i contracte</li><li>No hi ha epígraf de muntanya a Hisenda</li></ul></div>
- <div class="box rv"><h3>Què cal que coneguin</h3><ul><li>Tot parteix del client</li><li>El preu es calcula, no s’endevina</li><li>Els tràmits tenen ordre i terminis</li></ul></div>
+ <div class="box rv"><h3>Què cal que coneguin</h3><ul><li>Tot parteix del client</li><li>El preu es calcula, no s’endevina</li><li>Les decisions de seguretat es fan amb llindars</li></ul></div>
  <div class="box rv"><h3>Si fos client</h3><ul><li>Un guia titulat</li><li>Tot reservat i inclòs</li><li>Contracte i seguretat clars</li></ul></div></div>
- <div class="notes" hidden><b>Esborrany: canvia-ho pel que sentis de veritat.</b> Respon les tres preguntes de la professora. Sorpresa: la competència no té català; la figura d’agència de viatges amb caució; i l’epígraf. Important que coneguin: el fil conductor, el càlcul del preu i l’ordre dels tràmits. Com a client, valoraria guia titulat, tot reservat i un contracte clar.</div>
+ <div class="notes" hidden><b>Esborrany: canvia-ho pel que sentis de veritat.</b> Respon les tres preguntes de la professora. Sorpresa: la competència no té català; la figura d’agència de viatges amb caució; i l’epígraf. Important que coneguin: el fil conductor, el càlcul del preu i que la seguretat es decideix amb llindars. Com a client, valoraria guia titulat, tot reservat i un contracte clar.</div>
 </section>
 
 <section class="slide photo" data-t="Tancament" style="background-image:url(img/hero.jpg)">
@@ -187,7 +244,7 @@ img.fit{max-width:100%;max-height:100%;border-radius:1cqw;box-shadow:0 1cqw 3cqw
  <p class="lead rv" style="color:#d6ecea">GR20 Nord. <b style="color:var(--y)">Tot reservat. Només has de caminar.</b></p>
  <p class="rv" style="margin-top:5cqw;font-family:var(--serif);font-style:italic;font-size:3cqw;color:var(--y)">Preguntes?</p>
  <div class="cr">Foto: Rémih, CC BY-SA 4.0, Wikimedia Commons</div>
- <div class="notes" hidden>Gràcies, i si teniu preguntes, endavant.</div>
+ <div class="notes" hidden>Gràcies, i si teniu preguntes, endavant. El detall és als documents: tinc a mà l’Excel, el contracte i els annexos al botó de documents.</div>
 </section>
 </div>
 <button id="dbtn" type="button">Documents (D)</button>
