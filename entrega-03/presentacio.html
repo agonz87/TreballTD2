@@ -1,0 +1,210 @@
+<!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Presentació · GR20 Nord · Trescamins</title>
+<style>
+:root{--g:#0b5a5e;--g2:#0b7a75;--dk:#082f32;--dk2:#0d4549;--y:#e8b923;--o:#e08a1e;--ink:#10282b;--mut:#51666a;--l:#eaf3f2}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#041a1c;font-family:"Segoe UI",Inter,Arial,Helvetica,sans-serif;color:var(--ink)}
+#stage{position:fixed;inset:0 0 auto 0;height:calc(100% - var(--nh,0px));display:flex;align-items:center;justify-content:center}
+.slide{display:none;width:min(100vw,calc((100vh - var(--nh,0px))*16/9));aspect-ratio:16/9;position:relative;overflow:hidden;padding:4.6cqw 5.5cqw 4cqw;container-type:size;background:#f7faf9;font-size:1.9cqw;line-height:1.38}
+.slide.on{display:block;animation:fin .55s ease both}
+@keyframes fin{from{opacity:0;transform:translateX(2cqw)}to{opacity:1;transform:none}}
+@keyframes rv{from{opacity:0;transform:translateY(1.6cqw)}to{opacity:1;transform:none}}
+.on .rv{animation:rv .6s cubic-bezier(.2,.7,.2,1) both}.on .rv:nth-child(2){animation-delay:.12s}.on .rv:nth-child(3){animation-delay:.24s}.on .rv:nth-child(4){animation-delay:.36s}.on .rv:nth-child(5){animation-delay:.48s}.on .rv:nth-child(6){animation-delay:.6s}
+.slide::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1.1cqw;background:linear-gradient(var(--g2),var(--y))}
+.slide.dark::before,.slide.photo::before{display:none}
+.eb{font-size:1.45cqw;letter-spacing:.28cqw;text-transform:uppercase;color:var(--g2);font-weight:700;margin:0 0 .8cqw}
+.slide h2{font-size:3.7cqw;line-height:1.12;margin:0 0 2cqw;color:var(--dk);font-weight:800;letter-spacing:-.05cqw}
+.slide h2 em{font-style:normal;color:var(--g2)}
+.slide h3{font-size:2.1cqw;margin:0 0 .6cqw;color:var(--g);font-weight:700}
+.dark,.photo{color:#fff}.dark{background:radial-gradient(120% 120% at 80% 0%,#0f5d61 0%,var(--dk) 60%)}
+.dark h2,.photo h2{color:#fff}.dark h2 em,.photo h2 em{color:var(--y)}.dark .eb,.photo .eb{color:var(--y)}
+.photo{background-size:cover;background-position:center}.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(6,35,38,.94) 0%,rgba(6,35,38,.78) 48%,rgba(6,35,38,.25) 100%)}.photo>*{position:relative;z-index:1}
+.cr{position:absolute!important;right:2cqw;bottom:1.1cqw;font-size:1.05cqw;color:rgba(255,255,255,.55);z-index:2}
+ul{margin:.4cqw 0 0 0;padding:0;list-style:none}li{margin:.7cqw 0;padding-left:2cqw;position:relative}li::before{content:"";position:absolute;left:0;top:.75cqw;width:.9cqw;height:.9cqw;border-radius:50%;background:var(--y)}
+.cols{display:grid;gap:2cqw}.c2{grid-template-columns:1fr 1fr}.c3{grid-template-columns:repeat(3,1fr)}.c4{grid-template-columns:repeat(4,1fr)}
+.box{background:#fff;border:.12cqw solid #d3e3e1;border-left:.5cqw solid var(--g2);border-radius:.9cqw;padding:1.4cqw 1.8cqw;box-shadow:0 .6cqw 1.8cqw rgba(8,47,50,.07)}
+.dark .box,.photo .box{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);border-left-color:var(--y);box-shadow:none}
+.kp{background:#fff;border:.12cqw solid #d3e3e1;border-radius:1cqw;text-align:center;padding:1.5cqw .8cqw;font-size:1.55cqw;color:var(--mut);box-shadow:0 .6cqw 1.8cqw rgba(8,47,50,.07)}
+.kp b{display:block;font-size:3.6cqw;color:var(--g);line-height:1.1;font-weight:800;margin-bottom:.3cqw}
+.dark .kp,.photo .kp{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.2);color:#cfe6e4;box-shadow:none}.dark .kp b,.photo .kp b{color:var(--y)}
+.bignum{white-space:nowrap;font-size:8cqw;line-height:.95;font-weight:800;color:var(--g);letter-spacing:-.3cqw}.calc label{display:block;font-size:1.5cqw;color:var(--mut)}.calc input[type=range]{width:100%;accent-color:var(--g2)}.ok{color:#2e7d32}.ko{color:#c62828}
+.form{background:#fff;border:.12cqw solid #d3e3e1;border-radius:1cqw;overflow:hidden;box-shadow:0 .6cqw 1.8cqw rgba(8,47,50,.1)}.form .fh{display:flex;justify-content:space-between;align-items:center;background:var(--dk);color:#fff;padding:.7cqw 1.2cqw;font-weight:700;font-size:1.5cqw;letter-spacing:.1cqw}.form .fh i{font-style:normal;background:var(--y);color:#3b2f00;border-radius:2cqw;padding:.1cqw 1cqw;font-size:1.3cqw}.form table{box-shadow:none;border-radius:0}.form td{font-size:1.45cqw;padding:.6cqw 1cqw}.form td:first-child{background:var(--l);font-weight:700;width:34%}.chips{display:flex;flex-wrap:wrap;gap:.6cqw;padding:.9cqw 1cqw}.chips span{border:.12cqw solid var(--g2);border-radius:2cqw;padding:.2cqw 1cqw;font-size:1.35cqw;color:var(--g)}
+.bignum small{font-size:3cqw;color:var(--mut);font-weight:600;letter-spacing:0}
+table{border-collapse:collapse;width:100%;background:#fff;border-radius:.9cqw;overflow:hidden;box-shadow:0 .6cqw 1.8cqw rgba(8,47,50,.07)}
+td,th{padding:.85cqw 1.2cqw;font-size:1.7cqw;text-align:left;vertical-align:top;border-bottom:.1cqw solid #e0ecea}th{background:var(--g);color:#fff;font-weight:700}td.r,th.r{text-align:right}tr.t td{background:#fff6d6;font-weight:800}tr:last-child td{border-bottom:0}
+.fl{display:flex;align-items:stretch;gap:.9cqw}.fl>div{flex:1;background:rgba(255,255,255,.09);border:.12cqw solid rgba(255,255,255,.22);border-radius:1cqw;padding:1.3cqw 1.2cqw;font-size:1.65cqw;color:#d6ecea}.fl b{display:block;color:var(--y);font-size:2cqw;margin-bottom:.3cqw}.fl>i{align-self:center;font-style:normal;font-size:2.6cqw;color:var(--y)}
+.da{display:grid;grid-template-columns:1fr 1fr;gap:1.3cqw}.da>div{background:#fff;border-radius:1cqw;padding:0 1.6cqw 1cqw;font-size:1.65cqw;box-shadow:0 .6cqw 1.8cqw rgba(8,47,50,.08);overflow:hidden}
+.da h3{margin:0 -1.6cqw .7cqw;padding:.7cqw 1.6cqw;color:#fff;font-size:1.9cqw}.da .f h3{background:#2e7d32}.da .d h3{background:#ef6c00}.da .o h3{background:#1565c0}.da .a h3{background:#c62828}
+.da li{margin:.35cqw 0;padding-left:1.6cqw}.da li::before{background:#9ab;width:.7cqw;height:.7cqw;top:.7cqw}
+img.fit{max-width:100%;max-height:100%;border-radius:1cqw;box-shadow:0 1cqw 3cqw rgba(0,0,0,.28)}
+.logo{height:8.5cqw;background:#fff;border-radius:1.2cqw;padding:.9cqw}
+.lead{font-size:2.5cqw;line-height:1.3;margin:0}
+.q{font-size:3cqw;line-height:1.25;font-weight:700;color:var(--dk)}.q::before{content:"“";color:var(--y);font-size:6cqw;line-height:0;vertical-align:-1.8cqw;margin-right:.4cqw}
+.pn{position:absolute;right:2cqw;bottom:1.2cqw;font-size:1.3cqw;color:#8aa;z-index:3}.dark .pn,.photo .pn{color:rgba(255,255,255,.55)}
+#bar{position:fixed;left:0;top:0;height:.45vh;min-height:3px;background:linear-gradient(90deg,var(--g2),var(--y));z-index:20;transition:width .4s}
+#notes{position:fixed;left:0;right:0;bottom:0;height:var(--nh,0px);background:#0c2326;color:#e6f2f2;overflow:auto;padding:0 2vw;font-size:clamp(14px,1.5vw,20px);line-height:1.5}
+#notes .in{padding:10px 0;max-width:1200px;margin:auto}#notes b{color:var(--y)}
+#hud{position:fixed;top:8px;right:10px;color:#cfe;font-size:13px;z-index:9;background:rgba(0,0,0,.5);padding:4px 11px;border-radius:14px;transition:opacity .5s}#hud.h{opacity:0}#hud a{color:#ffd24a}
+@page{size:297mm 167mm;margin:0}@media print{html,body{background:#fff;height:auto}#stage{position:static;display:block;height:auto}.slide{display:block!important;width:100%;height:100vh;page-break-after:always;aspect-ratio:auto;animation:none!important}.rv{animation:none!important}#notes,#hud,#bar{display:none!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<div id="bar"></div>
+<div id="hud"><span id="cnt"></span> · ←/→ · F pantalla completa · N guió · T temporitzador <span id="tm"></span> · <a href="index.html">Dossier</a></div>
+<div id="stage">
+
+<section class="slide photo on" data-t="1 min · Portada" style="background-image:url(img/hero.jpg)">
+ <img class="logo rv" src="img/logo_c.png" alt="Trescamins">
+ <p class="eb rv" style="margin-top:4cqw">Escola de senderisme · Treball final</p>
+ <h2 class="rv" style="font-size:9.5cqw;margin:0 0 1cqw;line-height:1">GR20 <em>Nord</em></h2>
+ <p class="lead rv" style="max-width:48cqw">Una travessa pensada per a qui cuida els altres tot l’any</p>
+ <div class="cols c4 rv" style="margin-top:3.4cqw;max-width:78cqw"><div class="kp"><b>9</b>etapes</div><div class="kp"><b>8 + 1</b>clients i guia</div><div class="kp"><b>1.270 €</b>tot inclòs</div><div class="kp"><b>2–11</b>setembre 2027</div></div>
+ <p style="position:absolute;bottom:2.6cqw;left:5.5cqw;margin:0;color:#b6d6d3;font-size:1.5cqw;z-index:2">Albert Gonzalez Gomez · Trescamins · Guiatge de muntanya</p>
+ <div class="cr">Foto: Rémih, CC BY-SA 4.0, Wikimedia Commons</div>
+ <div class="notes" hidden>Bon dia. Soc l’Albert i us presento el GR20 Nord de Trescamins. <b>En 10 minuts</b> no us explicaré cada etapa, sinó el que fa que la travessa sigui una empresa: a qui la venem, quant costa, quins papers calen i com la donem a conèixer. Tot parteix d’una decisió: pensar primer en la persona i després en la ruta.</div>
+</section>
+
+<section class="slide dark" data-t="1 min · Fil conductor">
+ <p class="eb rv">El fil conductor</p>
+ <h2 class="rv">Primer la persona. <em>Després</em> la ruta.</h2>
+ <div class="fl rv" style="margin-top:3cqw"><div><b>1 · Client</b>Professionals que cuiden els altres</div><i>→</i><div><b>2 · Producte</b>Ruta oficial, 9 etapes, tot reservat</div><i>→</i><div><b>3 · Preu</b>1.270 € i agència de viatges amb garantia</div><i>→</i><div><b>4 · Seguretat</b>Guia titulat i plans per etapa</div><i>→</i><div><b>5 · Comunicació</b>«Tot reservat. Només has de caminar.»</div></div>
+ <p class="lead rv" style="margin-top:4cqw;max-width:70cqw;color:#d6ecea">Cada decisió s’explica pel perfil triat. Així el treball s’aguanta de dalt a baix.</p>
+ <div class="notes" hidden>Si fos client, el que més valoraria és que tot encaixi. Per això he seguit un fil: client, producte, preu, seguretat i comunicació. No he triat el preu mirant la competència, ni el missatge mirant la moda: tot surt de qui és el client.</div>
+</section>
+
+<section class="slide" data-t="1 min · El client">
+ <p class="eb rv">01 · El client</p>
+ <h2 class="rv">Qui <em>cuida els altres</em> tot l’any</h2>
+ <div class="cols" style="grid-template-columns:1.15fr 1fr;gap:3cqw">
+  <div class="rv"><p class="lead"><b>Personal sanitari</b> (perfil principal) i <b>professorat universitari</b> amb marge a principis de setembre (secundari), de 30 a 55 anys, amb experiència en trekking de diversos dies.</p>
+  <ul><li>Decideixen per als altres: a la muntanya volen que ho resolgui algú més.</li><li>Cultura de protocol: valoren titulació, plans i assegurança.</li><li>Poc temps: no poden passar setmanes buscant refugis.</li><li>Es fien dels companys i decideixen 4–8 mesos abans.</li></ul></div>
+  <div class="rv"><div class="box"><h3>Núria, 41 · infermera</h3>Vol el GR20 però no té temps de reservar refugis.</div><div class="box" style="margin-top:1.3cqw"><h3>Pau, 47 · metge de família</h3>Per un cop vol no haver de decidir.</div><div class="box" style="margin-top:1.3cqw"><h3>Elena, 39 · professora universitària</h3>Perfil secundari. Viatja sola i aquest any té marge abans de la docència.</div></div></div>
+ <div class="notes" hidden>El perfil és molt concret. Núria, Pau i Elena no volen un viatge barat; volen <b>un viatge resolt</b>. Els arguments que a altres clients els semblen lletra petita (titulació, assegurança, garantia d’insolvència) per a aquest perfil són arguments de venda. I setembre els pot encaixar: la sanitat reparteix vacances per torns durant tot l’any. El professorat universitari és el perfil secundari: les vacances són a l’agost i a principis de setembre només hi pot anar qui tingui marge, sobretot qui fa recerca.</div>
+</section>
+
+<section class="slide" data-t="1 min · El producte">
+ <p class="eb rv">02 · El producte</p>
+ <h2 class="rv">La ruta oficial, <em>sencera</em></h2>
+ <div class="cols" style="grid-template-columns:38% 1fr;gap:3cqw;align-items:start">
+  <img class="fit rv" src="img/map_all_c.png" alt="Mapa del GR20 Nord">
+  <div class="rv"><div class="cols c3"><div class="kp"><b>92,4</b>km</div><div class="kp"><b>+7.025</b>m de pujada</div><div class="kp"><b>2.607</b>m, punt més alt</div></div>
+  <ul style="margin-top:1.6cqw"><li>9 etapes, cap superior a 7 h 05 de marxa.</li><li>Nit en refugis del Parc, gîte i una nit en tenda.</li><li>Grup de 5 a 8 persones amb un guia titulat.</li><li>Refugis, menjars, taxi i assegurança inclosos.</li><li>Català i castellà: cap competidor ho ofereix.</li></ul></div></div>
+ <div class="notes" hidden>La ruta és l’oficial, sense dreceres. Són 92 km i 7.000 m de pujada en 9 etapes. El client no ha de reservar res: ho fem nosaltres. I hi ha un detall que em va sorprendre del mercat: tota la competència és francesa o anglòfona, i ningú ofereix guiatge en català.</div>
+</section>
+
+<section class="slide" data-t="1,5 min · Preu i pressupost">
+ <p class="eb rv">03 · Pressupost</p>
+ <h2 class="rv">El preu surt del <em>cost</em>, no de la competència</h2>
+ <div class="cols" style="grid-template-columns:.9fr 1.1fr 1fr;gap:2.4cqw;align-items:start">
+  <div class="rv calc"><div class="bignum"><span id="pp">1.270</span><small> €</small></div><p style="margin:.4cqw 0 1cqw;color:var(--mut)">per persona, tot inclòs (competència: 1.320–1.370 €)</p>
+   <label>Clients: <b id="pn">8</b></label><input type="range" id="sn" min="4" max="10" value="8">
+   <label style="margin-top:1cqw">Preu per client: <b id="pv">1.270 €</b></label><input type="range" id="sp" min="1000" max="1600" step="10" value="1270"></div>
+  <table class="rv"><tr><th colspan="2"><span id="tn">8</span> clients · <span id="tg">1 guia</span></th></tr><tr><td>Ingressos (IVA inclòs)</td><td class="r" id="t1">10.160 €</td></tr><tr><td>IVA (agències de viatges)</td><td class="r" id="t2">–866 €</td></tr><tr><td>Costos de la sortida</td><td class="r" id="t3">–7.692 €</td></tr><tr class="t"><td>Benefici abans d’IRPF</td><td class="r" id="t4">1.602 €</td></tr><tr><td>Net (reservant el 30 %)</td><td class="r" id="t5">1.121 €</td></tr></table>
+  <table class="rv"><tr><th>Clients</th><th class="r">Benefici</th></tr><tbody id="tsens"></tbody></table></div>
+ <div class="box rv" style="margin-top:2cqw;font-size:1.6cqw"><b>Benefici objectiu:</b> 1.650 € per sortida de 10 dies (≈ 165 € al dia), abans d’IRPF. És la retribució que vull pel meu treball; el preu es calcula perquè quedi aquest benefici. Un 60 % del cost és allotjament i menjars dels clients.</div>
+ <div class="notes" hidden>Calculo el preu a partir del cost de la sortida i d’un benefici objectiu de 165 € al dia. El resultat és 1.270 € amb 8 clients, per sota del mercat. Amb 4 clients perdo 330 €; amb 5 ja guanyo, i per això el contracte fixa un mínim de 5. Amb 9 caldria un segon guia, així que el límit és 8. <b>Aquí puc mostrar-ho en directe:</b> moc el control de clients i es veu que amb 4 perdo i amb 5 ja guanyo; moc el preu i es veu què passa si pujo fins al preu de la competència. <b>Ho dic amb honestedat:</b> el marge és ajustat, uns 112 € nets al dia, i algunes xifres (caució, assegurances) són estimacions fins a tenir pressupost.</div>
+</section>
+
+<section class="slide" data-t="1 min · Empresa i tràmits">
+ <p class="eb rv">04 · L’empresa</p>
+ <h2 class="rv">Què cal tenir <em>abans de cobrar</em></h2>
+ <div class="cols" style="grid-template-columns:1.25fr 1fr;gap:2.4cqw;align-items:start">
+ <table class="rv"><tr><th style="width:6%">#</th><th>Tràmit</th><th>Quan</th></tr>
+ <tr><td>1</td><td><b>ROPEC</b> · Generalitat (8461)</td><td>El primer: 3 mesos</td></tr>
+ <tr><td>2</td><td><b>Alta a Hisenda</b> (036) i epígrafs IAE</td><td>Abans d’iniciar</td></tr>
+ <tr><td>3</td><td><b>Alta d’autònom</b> (RETA)</td><td>Abans d’iniciar</td></tr>
+ <tr><td>4</td><td><b>Agència de viatges</b> + caució (21101)</td><td>Abans del 1r contracte</td></tr>
+ <tr><td>5</td><td><b>Declaració prèvia a França</b> (en francès)</td><td>3 mesos abans</td></tr>
+ <tr><td>6</td><td><b>AEGM, UIMLA i RC</b></td><td>Abans del tràmit 5</td></tr></table>
+ <div class="rv form"><div class="fh"><span>ANNEX A · ROPEC</span><i>Preparat</i></div>
+  <table><tr><td>Sol·licitant</td><td>Albert Gonzalez Gomez</td></tr><tr><td>Perfil</td><td>Monitor/a esportiu/va (guia de muntanya)</td></tr><tr><td>Titulació</td><td>Tècnic Esportiu en Mitja Muntanya</td></tr><tr><td>Modalitat</td><td>Autònom · Trescamins</td></tr><tr><td>RC</td><td>Pòlissa 0000/2027</td></tr><tr><td>Taxa · Presentació</td><td>Gratuït · en línia, amb signatura digital</td></tr></table>
+  <div class="chips"><span>036 Hisenda</span><span>RETA</span><span>Caució</span><span>Déclaration (FR)</span></div></div></div>
+ <div class="box rv" style="margin-top:1.6cqw;font-size:1.6cqw"><b>Calendari:</b> ROPEC al gener · alta censal i autònom al febrer–març · declaració a França al maig–juny. Tots els formularis són a l’annex, ja preparats (dades simulades).</div>
+ <div class="notes" hidden>Aquí hi ha dues coses que no esperava. Primera: com que vendem el viatge sencer, som <b>agència de viatges</b>, i cal una assegurança de caució que garanteixi els diners dels clients si fallo. Segona: no existeix cap epígraf d’Hisenda propi de muntanya, així que em dono d’alta en tots els que encaixen. Aquí veieu un dels formularis, l’annex del ROPEC, ja preparat amb les dades (simulades). I per guiar a Còrsega cal una declaració prèvia a França amb un dossier en francès, almenys 3 mesos abans.</div>
+</section>
+
+<section class="slide dark" data-t="0,5 min · Normativa">
+ <p class="eb rv">05 · Normativa</p>
+ <h2 class="rv">Què ens <em>obliga</em></h2>
+ <div class="cols c2"><div class="box rv"><h3 style="color:var(--y)">Viatges combinats</h3>RDL 1/2007: informació precontractual, contracte, cancel·lació i garantia d’insolvència. Ho cobreix el contracte i la caució.</div>
+ <div class="box rv"><h3 style="color:var(--y)">Exercici professional</h3>Titulació i ROPEC. Sense ROPEC, cobrar per guiar és una infracció greu (fins a 6.000 €).</div>
+ <div class="box rv"><h3 style="color:var(--y)">Parc Natural de Còrsega</h3>Reserva obligatòria de nits, foc prohibit fins al 30 de setembre, bivac prohibit i sortida de Calenzana abans de les 11:00.</div>
+ <div class="box rv"><h3 style="color:var(--y)">Dades personals</h3>RGPD: el formulari mèdic només el veuen el guia i l’oficina, i s’esborra després del viatge.</div></div>
+ <div class="notes" hidden>Quatre blocs: el viatge combinat, l’exercici professional, les normes del Parc i les dades de salut. Cada un té una resposta concreta al contracte i a la fitxa del client.</div>
+</section>
+
+<section class="slide" data-t="1 min · DAFO">
+ <p class="eb rv">06 · DAFO</p>
+ <h2 class="rv">Una travessa, <em>un perfil</em></h2>
+ <div class="da rv"><div class="d"><h3>Debilitats</h3><ul><li>Empresa nova, sense ressenyes</li><li>Un sol guia: màxim 8 clients</li><li>Marge ajustat (≈ 112 €/dia)</li><li>Costos i tràmits de partida</li></ul></div>
+ <div class="f"><h3>Fortaleses</h3><ul><li>Guia titulat, ROPEC i UIMLA</li><li>Ruta oficial, jornades ≤ 7 h 05</li><li>Preu tot inclòs per sota del mercat</li><li>Català i castellà</li></ul></div>
+ <div class="a"><h3>Amenaces</h3><ul><li>Operadors grans amb sortides setmanals</li><li>Refugis saturats i normes del Parc</li><li>Tempestes i risc d’incendi</li><li>Vacances per torns i calendari acadèmic</li></ul></div>
+ <div class="o"><h3>Oportunitats</h3><ul><li>El GR20 és un reclam internacional</li><li>«Que t’ho organitzin tot» val més</li><li>Col·legis professionals i campus</li><li>Fidelització: GR20 Sud i més travesses</li></ul></div></div>
+ <div class="notes" hidden>El DAFO no és d’una travessa qualsevol, sinó d’aquesta travessa per a aquest perfil. Les fortaleses (guia titulat, tot reservat) són justament el que aquest client valora. I les debilitats les ataco amb mesures concretes: mínim de 5, pagament en dos terminis, assegurances, i guanyar ressenyes amb una primera edició petita.</div>
+</section>
+
+<section class="slide" data-t="1,5 min · Màrqueting">
+ <p class="eb rv">07 · Màrqueting i publicitat</p>
+ <div class="q rv" style="margin:1cqw 0 3cqw">Tu cuides els altres tot l’any. Aquesta setmana deixa que ens n’ocupem nosaltres.</div>
+ <div class="cols c3"><div class="box rv"><h3>On els trobem</h3><ul><li>Col·legis d’infermeria i medicina</li><li>Equips d’hospital i CAP</li><li>Campus universitaris</li><li>Botigues i rocòdroms</li></ul></div>
+ <div class="box rv"><h3>Què fem</h3><ul><li>Instagram: story cada 2 setmanes, post cada setmana</li><li>Web amb contracte i preu</li><li>Flyers a botigues</li><li>Anuncis segmentats</li></ul></div>
+ <div class="box rv"><h3>Xifres</h3><ul><li>Publicitat: 100 € per sortida</li><li>≈ 12,5 € per client</li><li>32 consultes → 8 inscripcions</li><li>5 ressenyes públiques</li></ul></div></div>
+ <div class="notes" hidden>El missatge parla al que són, no al que fan: «tu cuides els altres». Els canals són els que ja fan servir: els col·legis professionals, els grups d’hospital, els campus. La publicitat de pagament és petita: 150 € d’anuncis segmentats a Instagram. Amb 100 € de publicitat per sortida, cada client em costa uns 12 € de captació. El gran motor és la recomanació entre companys.</div>
+</section>
+
+<section class="slide dark" data-t="0,5 min · Peces">
+ <p class="eb rv">08 · Peces</p>
+ <h2 class="rv">Flyer i story, que porten a la <em>web</em></h2>
+ <div class="cols" style="grid-template-columns:1fr 1fr 1.1fr;height:66%;align-items:center;justify-items:center;gap:3cqw"><img class="fit rv" src="img/flyer_gr20.png" alt="Flyer" style="max-height:100%"><img class="fit rv" src="img/story_gr20.png" alt="Story" style="max-height:100%"><div class="rv"><p class="lead">Dissenyades amb HTML i CSS.</p><ul><li>Nom, dates, missatge i imatge</li><li>Preu i crida a l’acció</li><li>La web és la peça central</li></ul></div></div>
+ <div class="notes" hidden>Aquí tenim el flyer per a botigues i rocòdroms, i la story d’Instagram. Totes dues porten a la web, on hi ha el programa, el preu i el contracte.</div>
+</section>
+
+<section class="slide" data-t="1 min · Aprenentatges">
+ <p class="eb rv">09 · Què m’emporto</p>
+ <h2 class="rv">Tres preguntes, <em>tres respostes</em></h2>
+ <div class="cols c3"><div class="box rv"><h3>Què m’ha sorprès</h3><ul><li>Cap operador guia en català</li><li>Som agència de viatges: caució i contracte</li><li>No hi ha epígraf de muntanya a Hisenda</li></ul></div>
+ <div class="box rv"><h3>Què cal que coneguin</h3><ul><li>Tot parteix del client</li><li>El preu es calcula, no s’endevina</li><li>Els tràmits tenen ordre i terminis</li></ul></div>
+ <div class="box rv"><h3>Si fos client</h3><ul><li>Un guia titulat</li><li>Tot reservat i inclòs</li><li>Contracte i seguretat clars</li></ul></div></div>
+ <div class="notes" hidden><b>Esborrany: canvia-ho pel que sentis de veritat.</b> Respon les tres preguntes de la professora. Sorpresa: la competència no té català; la figura d’agència de viatges amb caució; i l’epígraf. Important que coneguin: el fil conductor, el càlcul del preu i l’ordre dels tràmits. Com a client, valoraria guia titulat, tot reservat i un contracte clar.</div>
+</section>
+
+<section class="slide photo" data-t="Tancament" style="background-image:url(img/hero.jpg)">
+ <p class="eb rv" style="margin-top:7cqw">Trescamins · Guiatge de muntanya</p>
+ <h2 class="rv" style="font-size:8cqw;margin:0 0 1cqw;line-height:1">Gràcies</h2>
+ <p class="lead rv" style="color:#d6ecea">GR20 Nord. <b style="color:var(--y)">Tot reservat. Només has de caminar.</b></p>
+ <div class="cols c3 rv" style="margin-top:3.6cqw;max-width:78cqw"><div class="kp"><b>Dossier</b>Entrega 3 amb tot el detall</div><div class="kp"><b>Excel</b>Viabilitat amb fórmules</div><div class="kp"><b>Contracte</b>i formularis de tràmits</div></div>
+ <p class="rv" style="margin-top:2.4cqw;font-size:2.2cqw;color:var(--y)">Preguntes?</p>
+ <div class="cr">Foto: Rémih, CC BY-SA 4.0, Wikimedia Commons</div>
+ <div class="notes" hidden>Tot el detall (taules, Excel, contracte i tràmits) és al dossier de l’Entrega 3. Gràcies, i si teniu preguntes, endavant.</div>
+</section>
+</div>
+<div id="notes"><div class="in" id="nt"></div></div>
+<script>
+(function(){
+var S=[].slice.call(document.querySelectorAll('.slide')),i=0,notes=false,tmr=null,t0=0,hid=null;
+S.forEach(function(s,k){var p=document.createElement('div');p.className='pn';p.textContent=(k+1)+' / '+S.length;s.appendChild(p)});
+var hud=document.getElementById('hud');
+function wake(){hud.classList.remove('h');clearTimeout(hid);hid=setTimeout(function(){hud.classList.add('h')},3500)}
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach(function(s,k){s.classList.toggle('on',k===i)});
+ document.getElementById('cnt').textContent=(i+1)+'/'+S.length+' · '+(S[i].dataset.t||'');
+ document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';
+ var nn=S[i].querySelector('.notes');document.getElementById('nt').innerHTML='<b>Guió:</b> '+(nn?nn.innerHTML:'');
+ try{history.replaceState(null,'','#'+(i+1))}catch(e){}wake()}
+function setNotes(v){notes=v;document.documentElement.style.setProperty('--nh',v?'26vh':'0px')}
+function fmt(ms){var s=Math.floor(ms/1000),m=Math.floor(s/60);s=s%60;return m+':'+(s<10?'0':'')+s}
+document.addEventListener('keydown',function(e){var k=e.key;if(e.target&&e.target.tagName==='INPUT'&&(k==='ArrowLeft'||k==='ArrowRight'||k===' '||k==='Home'||k==='End'))return;
+ if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='Enter'){e.preventDefault();show(i+1)}
+ else if(k==='ArrowLeft'||k==='PageUp'||k==='Backspace'){e.preventDefault();show(i-1)}
+ else if(k==='Home')show(0);else if(k==='End')show(S.length-1);
+ else if(k==='n'||k==='N')setNotes(!notes);
+ else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen()}
+ else if(k==='t'||k==='T'){if(tmr){clearInterval(tmr);tmr=null;document.getElementById('tm').textContent=''}else{t0=Date.now();tmr=setInterval(function(){document.getElementById('tm').textContent='⏱ '+fmt(Date.now()-t0)+' / 10:00'},500)}wake()}
+});
+document.addEventListener('mousemove',wake);
+document.getElementById('stage').addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.calc,input,button'))return;var r=window.innerWidth;show(e.clientX<r*0.3?i-1:i+1)});
+window.addEventListener('hashchange',function(){var n=parseInt(location.hash.slice(1),10);if(!isNaN(n)&&n-1!==i)show(n-1)});
+(function(){var $=function(x){return document.getElementById(x)};function eur(x){return Math.round(x).toLocaleString('ca-ES')+' €'}
+ function calc(n,p){var g=n>8?2:1,tx=Math.ceil((n+g)/6),a=580.125,A=a*n+60*n+25*tx,B=a*g+(g>1?1200:0)+599*g+450+1450/3+150+0.05*A,c=A+B,inc=p*n,iva=(inc-A)*21/121,b=inc-iva-c;return{g:g,c:c,inc:inc,iva:iva,b:b,net:b*0.7}}
+ function upd(){var n=+$('sn').value,p=+$('sp').value,r=calc(n,p);$('pn').textContent=n;$('pv').textContent=eur(p);$('pp').textContent=p.toLocaleString('ca-ES');$('tn').textContent=n;$('tg').textContent=r.g+(r.g>1?' guies':' guia');
+  $('t1').textContent=eur(r.inc);$('t2').textContent='–'+eur(r.iva);$('t3').textContent='–'+eur(r.c);$('t4').textContent=eur(r.b);$('t5').textContent=eur(r.net);$('t4').className='r '+(r.b<0?'ko':'');
+  var s='';[4,5,6,7,8,9,10].forEach(function(k){var q=calc(k,p);s+='<tr'+(k===n?' class="t"':'')+'><td>'+k+(k===5?' (mínim)':k===8?' (màxim)':'')+'</td><td class="r '+(q.b<0?'ko':'')+'">'+eur(q.b)+'</td></tr>'});$('tsens').innerHTML=s}
+ $('sn').addEventListener('input',upd);$('sp').addEventListener('input',upd);upd();})();
+var h=parseInt(location.hash.slice(1),10);show(isNaN(h)?0:h-1);
+})();
+</script></body></html>
