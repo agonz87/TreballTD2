@@ -1,6 +1,6 @@
 <!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Empresa, pressupost i màrqueting · GR20 Nord · Trescamins</title><meta name="description" content="Entrega 3: perfil del viatger, pressupost i viabilitat, normativa i tràmits per obrir l'empresa, DAFO i pla de màrqueting i publicitat del GR20 Nord (Trescamins).">
 <link rel="stylesheet" href="css/e03.css"></head><body>
-<div class="top"><div class="in"><b>Entrega 3 · GR20 Nord</b><a href="#fil">Fil conductor</a><a href="#perfil">Perfil</a><a href="#pressupost">Pressupost</a><a href="#empresa">Empresa i normativa</a><a href="#dafo">DAFO</a><a href="#marqueting">Màrqueting</a><a href="#peces">Peces</a><a href="#calc">Calculadora</a><a href="#docs">Documents</a><a class="pres" href="presentacio.html">Presentació (10 min)</a></div></div>
+<div class="top"><div class="in"><b>Entrega 3 · GR20 Nord</b><a href="#fil">Fil conductor</a><a href="#perfil">Perfil</a><a href="#pressupost">Pressupost</a><a href="#empresa">Empresa i normativa</a><a href="#dafo">DAFO</a><a href="#marqueting">Màrqueting</a><a href="#peces">Peces</a><a href="#docs">Documents</a><a class="pres" href="presentacio.html">Presentació (10 min)</a></div></div>
 <main>
 
 <div class="pg">
@@ -90,61 +90,7 @@
  <tr class="pos"><td class="c">7</td><td class="c">1</td><td class="r">7.020 €</td><td class="r">1.114 €</td></tr>
  <tr class="pos"><td class="c"><b>8 (màxim amb un guia)</b></td><td class="c">1</td><td class="r">7.692 €</td><td class="r">1.602 €</td></tr></table></div>
  <div class="note"><b>Per això el contracte fixa un mínim de 5 persones.</b> Amb 4 la sortida perd diners; amb 5 ja hi ha benefici. Amb 9 clients caldria un segon guia i el resultat seria negatiu (–288 €), de manera que el grup es limita a 8.</div>
- <h3 id="calc">Calculadora de viabilitat (les fórmules de l’Excel)</h3>
- <p>Canvia el nombre de clients, el preu o qualsevol cost i es recalcula tot. Les fórmules són les de l’Excel «Estudi de viabilitat» (règim especial d’agències de viatges). Fins a 8 clients hi ha 1 guia; amb més clients se’n necessiten 2.</p>
- <div class="calc" id="calcbox">
-  <div class="ins">
-   <div><label>Clients: <b id="o_n">8</b></label><input type="range" id="i_n" min="4" max="10" value="8"></div>
-   <div><label>Preu per client (IVA inclòs, €)</label><input type="number" id="i_p" value="1270" step="10"></div>
-   <div><label>Benefici objectiu per sortida (€)</label><input type="number" id="i_t" value="1650" step="50"></div>
-   <div><label>Allotjament i menjars per persona (€)</label><input type="number" id="i_a" value="580.125" step="5"></div>
-   <div><label>Assegurança accidents i rescat per client (€)</label><input type="number" id="i_s" value="60"></div>
-   <div><label>Assegurança de caució per viatge (€)</label><input type="number" id="i_c" value="450"></div>
-   <div><label>Vol i transport del guia, per guia (€)</label><input type="number" id="i_v" value="599"></div>
-   <div><label>Costos anuals fixos (RC, ROPEC, francès, web) (€)</label><input type="number" id="i_f" value="1450"></div>
-   <div><label>Sortides a l’any</label><input type="number" id="i_y" value="3" min="1"></div>
-   <div><label>Reserva per IRPF i autònom (%)</label><input type="number" id="i_r" value="30"></div>
-  </div>
-  <p style="margin:10px 0 0"><button type="button" id="b_rec">Posa el preu necessari per al benefici objectiu</button> <button type="button" id="b_res">Restableix els valors</button></p>
-  <div class="outs">
-   <div><b id="r_cost">–</b>costos totals</div><div><b id="r_inc">–</b>ingressos (IVA inclòs)</div><div><b id="r_iva">–</b>IVA a ingressar</div>
-   <div id="bx_ben"><b id="r_ben">–</b>benefici abans d’IRPF</div><div><b id="r_net">–</b>benefici net</div><div><b id="r_day">–</b>net per dia de feina (10 dies)</div>
-   <div><b id="r_need">–</b>preu necessari per client</div><div><b id="r_mk">–</b>respecte al mercat (1.370 €)</div>
-  </div>
-  <div class="tw"><table><tr><th class="c">Clients</th><th class="c">Guies</th><th class="r">Costos</th><th class="r">Benefici abans d’IRPF (amb el preu de dalt)</th></tr><tbody id="sens"></tbody></table></div>
-  <p class="small" style="margin:6px 0 0">Les xifres de preu del Parc, la caució i les assegurances són estimacions (vegeu la nota de sota); per això es poden canviar.</p>
- </div>
- <script>
- (function(){
-  var D={n:8,p:1270,t:1650,a:580.125,s:60,c:450,v:599,f:1450,y:3,r:30};
-  var ids={n:'i_n',p:'i_p',t:'i_t',a:'i_a',s:'i_s',c:'i_c',v:'i_v',f:'i_f',y:'i_y',r:'i_r'};
-  function $(i){return document.getElementById(i)}
-  function val(k){var x=parseFloat($(ids[k]).value);return isNaN(x)?D[k]:x}
-  function eur(x){return Math.round(x).toLocaleString('ca-ES')+' €'}
-  function calc(n,v,price){
-   var g=n>8?2:1,taxis=Math.ceil((n+g)/6);
-   var A=v.a*n+v.s*n+25*taxis;
-   var B=v.a*g+(g>1?1200*(g-1):0)+v.v*g+v.c+v.f/v.y+150+0.05*A;
-   var cost=A+B,inc=price*n,iva=(inc-A)*21/121,ben=inc-iva-cost;
-   var need=((v.t+B+A*100/121)*1.21)/n;
-   return{g:g,A:A,B:B,cost:cost,inc:inc,iva:iva,ben:ben,net:ben*(1-v.r/100),need:need};
-  }
-  function vals(){var o={};for(var k in ids)o[k]=val(k);return o}
-  function upd(){
-   var v=vals(),n=Math.round(v.n);$('o_n').textContent=n;var r=calc(n,v,v.p);
-   $('r_cost').textContent=eur(r.cost);$('r_inc').textContent=eur(r.inc);$('r_iva').textContent=eur(r.iva);
-   $('r_ben').textContent=eur(r.ben);$('r_net').textContent=eur(r.net);$('r_day').textContent=eur(r.net/10);
-   $('r_need').textContent=eur(r.need);var d=v.p-1370;$('r_mk').textContent=(d>0?'+':'')+eur(d);
-   $('bx_ben').className=r.ben<0?'neg':'pos';
-   var h='';for(var k=4;k<=10;k++){var q=calc(k,v,v.p);h+='<tr class="'+(q.ben<0?'neg':'pos')+(k===n?' tot':'')+'"><td class="c">'+k+'</td><td class="c">'+q.g+'</td><td class="r">'+eur(q.cost)+'</td><td class="r">'+eur(q.ben)+'</td></tr>'}
-   $('sens').innerHTML=h;
-  }
-  for(var k in ids)$(ids[k]).addEventListener('input',upd);
-  $('b_rec').addEventListener('click',function(){var v=vals(),r=calc(Math.round(v.n),v,v.p);$('i_p').value=Math.ceil(r.need/10)*10;upd()});
-  $('b_res').addEventListener('click',function(){for(var k in ids)$(ids[k]).value=D[k];upd()});
-  upd();
- })();
- </script>
+ <p>Tots els càlculs (costos per escenari, IVA del règim especial, preu i benefici) són a l’<a href="docs/GR20_Nord_Estudi_de_viabilitat.xlsx">Excel de viabilitat</a>, amb fórmules: es pot canviar qualsevol dada i es recalcula tot.</p>
  <h3>Comparació amb el mercat</h3>
  <div class="tw"><table><tr><th>Operador</th><th>Programa</th><th>Preu per persona</th><th>Idioma</th></tr>
  <tr><td>Corsica Aventure</td><td>GR20 Nord, 9 dies / 8 nits (6–12 persones)</td><td>1.320–1.370 € (FR) · 1.410–1.460 € (EN)</td><td>Francès i anglès</td></tr>
