@@ -52,6 +52,17 @@ img.fit{max-width:100%;max-height:100%;border-radius:1cqw;box-shadow:0 1cqw 3cqw
 @page{size:297mm 167mm;margin:0}#dbtn{position:fixed;left:10px;bottom:10px;z-index:30;font:600 13px Segoe UI,Arial,sans-serif;background:#e6a82a;color:#2a1c00;border:0;border-radius:16px;padding:6px 14px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.4)}#dbtn:hover{background:#f3bd4a}
 #dp{position:fixed;left:0;top:0;bottom:0;width:min(440px,92vw);background:#14161f;color:#e8ecf4;z-index:40;transform:translateX(-102%);transition:transform .25s;overflow:auto;padding:18px 20px;box-shadow:4px 0 24px rgba(0,0,0,.5);font-family:Segoe UI,Arial,sans-serif}#dp.on{transform:none}#dp h3{margin:16px 0 6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#e6a82a}#dp a{display:block;color:#fff;text-decoration:none;padding:8px 10px;border-radius:8px;background:rgba(255,255,255,.07);margin:4px 0;font-size:15px}#dp a:hover{background:rgba(255,255,255,.16)}#dp a small{display:block;color:#aab4c8;font-size:12px}#dp .x{float:right;background:none;border:0;color:#fff;font-size:22px;cursor:pointer}#dp .t{font-size:18px;font-weight:700}
 @media print{#dbtn,#dp{display:none!important}html,body{background:#fff;height:auto}#stage{position:static;display:block;height:auto}.slide{display:block!important;width:100%;height:100vh;page-break-after:always;aspect-ratio:auto;animation:none!important}.rv{animation:none!important}#notes,#hud,#bar{display:none!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"><style>
+.lmap{height:29cqw;border:.15cqw solid #d9cbb2;background:#e9dfcb}.pmapimg{display:none;width:100%}
+.pdet{margin-top:.8cqw;font-size:1.45cqw;line-height:1.3;min-height:8cqw;background:#fffaf1;border-top:.3cqw solid var(--g2);padding:.7cqw 1.1cqw}
+.pdet .t{font-family:var(--serif);font-size:1.9cqw;font-weight:700;color:var(--dk)}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:.8cqw}
+.pday{background:#fffaf1;border-left:.6cqw solid var(--c,#c2491d);padding:.6cqw .9cqw;cursor:pointer;font-size:1.45cqw;line-height:1.2;transition:.15s}
+.pday:hover,.pday.on{background:#fff;box-shadow:0 .4cqw 1.4cqw rgba(33,28,25,.2)}
+.pday .dn{font-size:1.05cqw;font-weight:800;letter-spacing:.1cqw;text-transform:uppercase;color:var(--mut)}
+.pday b{display:block;margin:.1cqw 0 .25cqw;color:var(--ink)}.pday .m{font-size:1.2cqw;color:var(--mut)}
+.mk{width:22px;height:22px;border-radius:50%;background:#171a26;color:#fff;font:700 12px/22px Arial;text-align:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.5)}.mk.s{background:#c2491d}
+@media print{.lmap{display:none!important}.pmapimg{display:block!important}}
 </style></head><body>
 <div id="bar"></div>
 <div id="hud"><span id="cnt"></span> · ←/→ · F pantalla completa · N guió · T temporitzador <span id="tm"></span> · <a href="../entrega-02/">Dossier</a></div>
@@ -75,7 +86,30 @@ img.fit{max-width:100%;max-height:100%;border-radius:1cqw;box-shadow:0 1cqw 3cqw
   <div class="cols c2" style="margin-top:1.4cqw;gap:1.4cqw"><div class="box rv" style="font-size:1.6cqw"><h3>El preu inclou</h3>Guia titulat · 9 nits (refugis, gîte i tenda) · esmorzar, pícnic i sopar · taxi Calvi–Calenzana · assegurança de RC, accidents i rescat.</div>
   <div class="box rv" style="font-size:1.6cqw"><h3>No inclou</h3>Vols o ferri fins a Calvi i tornada des de Vizzavona · begudes · assegurança de cancel·lació · material personal.</div></div></div></div>
  <div class="cols c4 rv" style="margin-top:1.6cqw;gap:1.2cqw"><div class="kp" style="font-size:1.5cqw"><b style="font-size:2cqw">Grups petits</b>5 a 8 persones</div><div class="kp" style="font-size:1.5cqw"><b style="font-size:2cqw">Seguretat amb mètode</b>plans per etapa</div><div class="kp" style="font-size:1.5cqw"><b style="font-size:2cqw">Empresa en regla</b>contracte i garantia</div><div class="kp" style="font-size:1.5cqw"><b style="font-size:2cqw">Un sol interlocutor</b>català i castellà</div></div>
- <div class="notes" hidden><b>Part comercial (uns 35 segons).</b> La ruta oficial sencera: uns 92 quilòmetres i uns 7.000 metres de pujada, amb el punt més alt a 2.607 metres. El preu inclou guia titulat, nou nits, tots els àpats, el taxi d’arribada i l’assegurança; no inclou el viatge fins a Calvi. I quatre raons per triar-nos: grups petits, seguretat amb mètode, una empresa en regla amb contracte i garantia d’insolvència, i un sol interlocutor, en català i castellà. <b>Aquí tanco la part comercial i passo al guia.</b></div>
+ <div class="notes" hidden><b>Part comercial (uns 35 segons).</b> La ruta oficial sencera: uns 92 quilòmetres i uns 7.000 metres de pujada, amb el punt més alt a 2.607 metres. El preu inclou guia titulat, nou nits, tots els àpats, el taxi d’arribada i l’assegurança; no inclou el viatge fins a Calvi. I quatre raons per triar-nos: grups petits, seguretat amb mètode, una empresa en regla amb contracte i garantia d’insolvència, i un sol interlocutor, en català i castellà. <b>I us presento el guia que us acompanyarà.</b></div>
+</section>
+
+<section class="slide" data-t="0:25 · El dia a dia">
+ <p class="eb rv">Presentació comercial · El dia a dia</p>
+ <h2 class="rv" style="font-size:3.2cqw;margin-bottom:1.2cqw">Nou etapes, <em>un refugi cada nit</em></h2>
+ <div class="cols" style="grid-template-columns:1.08fr 1fr;gap:2cqw;align-items:start">
+  <div class="rv"><div id="pmap" class="lmap"></div><img class="pmapimg" src="img/map_all_c.png" alt="Mapa del GR20 Nord">
+   <div id="pdet" class="pdet"><b>Toca un dia</b> per ampliar-lo al mapa.</div></div>
+  <div class="pgrid rv"><div class="pday" data-i="0"><div class="dn">Dia 1</div><b>Calenzana → Ortu di u Piobbu</b><div class="m">11,4 km · ↑ 1.270 m · ↓ 35 m · 6 h 30</div></div><div class="pday" data-i="1"><div class="dn">Dia 2</div><b>Ortu → Bocca di Pisciaghja → Carrozzu</b><div class="m">7,4 km · ↑ 550 m · ↓ 800 m · 6 h 40</div></div><div class="pday" data-i="2"><div class="dn">Dia 3</div><b>Carrozzu → Spasimata → Asco Stagnu</b><div class="m">4,9 km · ↑ 765 m · ↓ 610 m · 5 h 15</div></div><div class="pday" data-i="3"><div class="dn">Dia 4</div><b>Asco Stagnu → Pointe des Éboulis → Tighjettu</b><div class="m">8,5 km · ↑ 1.215 m · ↓ 950 m · 7 h 35</div></div><div class="pday" data-i="4"><div class="dn">Dia 5</div><b>Tighjettu → Ciottulu → Col de Vergio</b><div class="m">15,0 km · ↑ 655 m · ↓ 870 m · 7 h 10</div></div><div class="pday" data-i="5"><div class="dn">Dia 6</div><b>Vergio → Bocca a Reta → Manganu</b><div class="m">16,6 km · ↑ 575 m · ↓ 440 m · 6 h 30</div></div><div class="pday" data-i="6"><div class="dn">Dia 7</div><b>Manganu → Brèche de Capitello → Petra Piana</b><div class="m">8,4 km · ↑ 770 m · ↓ 530 m · 5 h 15</div></div><div class="pday" data-i="7"><div class="dn">Dia 8</div><b>Petra Piana → Tolla → L’Onda</b><div class="m">10,1 km · ↑ 525 m · ↓ 940 m · 5 h 00</div></div><div class="pday" data-i="8"><div class="dn">Dia 9</div><b>L’Onda → Punta Muratello → Vizzavona</b><div class="m">10,2 km · ↑ 705 m · ↓ 1.185 m · 5 h 40</div></div></div></div>
+ <div class="notes" hidden><b>El dia a dia (uns 25 segons).</b> Aquestes són les nou etapes. Cada dia té la seva distància, el desnivell i el temps de marxa, i cada nit dormim en un refugi. <b>Toco un dia i el mapa s’amplia</b>: per exemple el dia 4, l’etapa reina, amb la Pointe des Éboulis, el punt més alt del GR20.</div>
+</section>
+
+<section class="slide" data-t="0:20 · El teu guia">
+ <p class="eb rv">Presentació comercial · El teu guia</p>
+ <h2 class="rv" style="font-size:3.4cqw;margin-bottom:1.6cqw">Et guiarà un professional <em>d’alta muntanya</em></h2>
+ <div class="cols" style="grid-template-columns:22cqw 1fr;gap:3cqw;align-items:start">
+  <div class="rv"><img src="img/guia_jordi.jpg" alt="Jordi Gerones Capell, guia de muntanya" style="width:22cqw;height:22cqw;object-fit:cover;display:block;box-shadow:0 .8cqw 2.4cqw rgba(33,28,25,.25)"><div style="margin-top:.8cqw;font-size:1.3cqw;color:var(--mut)">Inscrit a l’AEGM · núm. 568 · Girona</div></div>
+  <div class="rv"><div style="font-family:var(--serif);font-size:3.4cqw;font-weight:700;color:var(--dk);line-height:1.1">Jordi Gerones Capell</div>
+   <div style="font-size:1.8cqw;color:var(--g2);font-weight:700;margin:.5cqw 0 1.4cqw">Guia d’alta muntanya · Tècnic Esportiu Superior en Alta Muntanya · Acreditació UIAGM</div>
+   <p style="font-size:1.75cqw;margin:0 0 1.2cqw">Guia titulat amb la màxima qualificació del guiatge de muntanya i acreditació internacional UIAGM. Té una àmplia experiència conduint grups per terreny exigent i treballa amb rigor i amb mètode: prepara cada etapa amb les dades a la mà, decideix amb criteris clars i posa la seguretat del grup per davant de l’horari.</p>
+   <p style="font-size:1.75cqw;margin:0">Explica el perquè de cada decisió, marca el ritme de la persona més lenta i s’assegura que tothom arribi al refugi amb bones sensacions.</p>
+   <div class="cols c3" style="margin-top:1.8cqw;gap:1.2cqw"><div class="kp" style="font-size:1.35cqw"><b style="font-size:1.8cqw">Titulació oficial</b>Alta Muntanya</div><div class="kp" style="font-size:1.35cqw"><b style="font-size:1.8cqw">UIAGM</b>acreditació internacional</div><div class="kp" style="font-size:1.35cqw"><b style="font-size:1.8cqw">Rigor i seguretat</b>decisions amb criteri</div></div></div></div>
+ <div class="notes" hidden><b>El guia (uns 20 segons).</b> Qui us acompanyarà és el Jordi Gerones, guia d’alta muntanya amb el títol de tècnic esportiu superior i l’acreditació internacional UIAGM, inscrit a l’AEGM. És un professional rigorós: prepara cada etapa amb les dades, decideix amb criteris clars i posa la seguretat per davant de l’horari. <b>Després passo a explicar-li el dossier a ell.</b></div>
 </section>
 
 <section class="slide dark" data-t="0:30 · Explicació al guia">
@@ -248,13 +282,51 @@ img.fit{max-width:100%;max-height:100%;border-radius:1cqw;box-shadow:0 1cqw 3cqw
 <a href="../entrega-01/docs/Gonzalez_Albert_Entrega_01_Client.pdf" target="_blank" rel="noopener">Dossier comercial en PDF<small>16 pàgines</small></a>
 </div>
 <div id="notes"><div class="in" id="nt"></div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><script src="js/tracks.js"></script><script>
+(function(){
+var DAYS=[[1,"Calenzana → Ortu di u Piobbu","11,4","1.270","35","6 h 30","Ortu di u Piobbu · tenda de lloguer del Parc","Camí de mules i pujada constant fins al primer refugi, passant pel promontori d’Arghjova."],[2,"Ortu → Bocca di Pisciaghja → Carrozzu","7,4","550","800","6 h 40","Refugi de Carrozzu","Paisatge mineral i pedreres. Cim del dia: Bocca di Pisciaghja (2.020 m)."],[3,"Carrozzu → Spasimata → Asco Stagnu","4,9","765","610","5 h 15","Refugi d’Asco Stagnu","Passarel·la penjant de Spasimata, llac de la Muvrella i baixada entre pins laricios."],[4,"Asco Stagnu → Pointe des Éboulis → Tighjettu","8,5","1.215","950","7 h 35","Refugi de Tighjettu","L’etapa reina: Pointe des Éboulis, el punt més alt del GR20 (2.607 m), amb passos de cadenes."],[5,"Tighjettu → Ciottulu → Col de Vergio","15,0","655","870","7 h 10","Castel di Vergio · gîte","Massís de Paglia Orba, bergeries de Ballone i refugi de Ciottulu (1.991 m)."],[6,"Vergio → Bocca a Reta → Manganu","16,6","575","440","6 h 30","Refugi de Manganu","Etapa rodona: llac de Ninu, pozzines, cavalls i vistes llargues."],[7,"Manganu → Brèche de Capitello → Petra Piana","8,4","770","530","5 h 15","Refugi de Petra Piana","Brèche de Capitello amb cadenes i escales, i llacs d’alta muntanya."],[8,"Petra Piana → Tolla → L’Onda","10,1","525","940","5 h 00","Refugi de l’Onda","Dia de recuperació: vall del Manganello i passarel·la de Tolla."],[9,"L’Onda → Punta Muratello → Vizzavona","10,2","705","1.185","5 h 40","Final de la ruta · Vizzavona","Punta Muratello, boscos de Vizzavona i les cascades dels Anglais."]];var map,layers=[],all=[],cur=-1;
+function $(x){return document.getElementById(x)}
+window.initDayMap=function(){
+ var el=$('pmap');if(!el||!window.L||!window.GR20||!el.offsetWidth)return;
+ if(map){map.invalidateSize();return}
+ map=L.map('pmap',{scrollWheelZoom:false,keyboard:false});
+ L.tileLayer('https://tile.opentopomap.org/{z}/{x}/{y}.png',{maxZoom:16,attribution:'© OpenStreetMap, SRTM | © OpenTopoMap (CC-BY-SA)'}).addTo(map);
+ GR20.forEach(function(d,i){
+  var pl=L.polyline(d.line,{color:d.color,weight:5,opacity:.9}).addTo(map);
+  pl.on('click',function(){focus(i)});layers.push(pl);all=all.concat(d.line);
+  var e=d.line[d.line.length-1];
+  L.marker(e,{icon:L.divIcon({className:'',html:'<div class="mk'+(i===8?' s':'')+'">'+d.k+'</div>',iconSize:[22,22]})}).addTo(map);
+ });
+ L.marker(GR20[0].line[0],{icon:L.divIcon({className:'',html:'<div class="mk s">S</div>',iconSize:[22,22]})}).addTo(map).bindTooltip('Calenzana');
+ map.fitBounds(L.latLngBounds(all),{padding:[14,14]});
+ setTimeout(function(){map.invalidateSize();map.fitBounds(L.latLngBounds(all),{padding:[14,14]})},400);
+};
+function showAll(){
+ cur=-1;layers.forEach(function(l){l.setStyle({weight:5,opacity:.9})});
+ map.fitBounds(L.latLngBounds(all),{padding:[14,14]});
+ document.querySelectorAll('.pday').forEach(function(c){c.classList.remove('on')});
+ $('pdet').innerHTML='<b>Toca un dia</b> per ampliar-lo al mapa.';
+}
+function focus(i){
+ if(!map){initDayMap();if(!map)return}
+ if(cur===i){showAll();return}
+ cur=i;layers.forEach(function(l,j){l.setStyle({weight:j===i?8:4,opacity:j===i?1:.3})});
+ map.fitBounds(layers[i].getBounds(),{padding:[26,26]});
+ document.querySelectorAll('.pday').forEach(function(c,j){c.classList.toggle('on',j===i)});
+ var d=DAYS[i];
+ $('pdet').innerHTML='<div class="t">Dia '+d[0]+' · '+d[1]+'</div><div>'+d[7]+'</div><div style="color:var(--g2);font-weight:700;margin-top:.3cqw">Nit: '+d[6]+' <a class="lk" href="#" id="pall">Tota la ruta</a></div>';
+ var b=$('pall');if(b)b.addEventListener('click',function(e){e.preventDefault();showAll()});
+}
+document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('.pday');if(c)focus(+c.getAttribute('data-i'))});
+})();
+</script>
 <script>
 (function(){
 var S=[].slice.call(document.querySelectorAll('.slide')),i=0,notes=false,tmr=null,t0=0,hid=null;
 S.forEach(function(s,k){var p=document.createElement('div');p.className='pn';p.textContent=(k+1)+' / '+S.length;s.appendChild(p);if(!s.classList.contains('dark')&&!s.classList.contains('photo')){var lg=document.createElement('img');lg.className='tl';lg.src='img/logo_c.png';lg.alt='';s.appendChild(lg);var ft=document.createElement('div');ft.className='ft';ft.textContent='Trescamins · GR20 Nord';s.appendChild(ft)}});
 var hud=document.getElementById('hud');
 function wake(){hud.classList.remove('h');clearTimeout(hid);hid=setTimeout(function(){hud.classList.add('h')},3500)}
-function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach(function(s,k){s.classList.toggle('on',k===i)});
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach(function(s,k){s.classList.toggle('on',k===i)});if(window.initDayMap)setTimeout(initDayMap,80);
  document.getElementById('cnt').textContent=(i+1)+'/'+S.length+' · '+(S[i].dataset.t||'');
  document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';
  var nn=S[i].querySelector('.notes');document.getElementById('nt').innerHTML='<b>Guió:</b> '+(nn?nn.innerHTML:'');
@@ -271,7 +343,7 @@ document.addEventListener('keydown',function(e){var k=e.key;if(e.target&&e.targe
 });
 var dp=document.getElementById('dp');function tdp(v){dp.classList.toggle('on',typeof v==='boolean'?v:!dp.classList.contains('on'))}document.getElementById('dbtn').addEventListener('click',function(){tdp()});document.getElementById('dx').addEventListener('click',function(){tdp(false)});document.addEventListener('keydown',function(e){if(e.key==='d'||e.key==='D')tdp();else if(e.key==='Escape')tdp(false)});
 document.addEventListener('mousemove',wake);
-document.getElementById('stage').addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.calc,input,button,a'))return;var r=window.innerWidth;show(e.clientX<r*0.3?i-1:i+1)});
+document.getElementById('stage').addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.calc,input,button,a,.lmap,.pday,#pdet'))return;var r=window.innerWidth;show(e.clientX<r*0.3?i-1:i+1)});
 window.addEventListener('hashchange',function(){var n=parseInt(location.hash.slice(1),10);if(!isNaN(n)&&n-1!==i)show(n-1)});
 var h=parseInt(location.hash.slice(1),10);show(isNaN(h)?0:h-1);
 })();
