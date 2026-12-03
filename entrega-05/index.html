@@ -1,0 +1,278 @@
+<!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Presentació i defensa · GR20 Nord · Trescamins</title>
+<style>
+:root{--g:#8a3414;--g2:#c2491d;--dk:#171a26;--dk2:#252a3c;--y:#e6a82a;--o:#c2491d;--ink:#211c19;--mut:#6c6158;--l:#efe5d3;--paper:#f5efe4;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#0c0d14;font-family:"Segoe UI",Inter,Arial,Helvetica,sans-serif;color:var(--ink)}
+#stage{position:fixed;inset:0 0 auto 0;height:calc(100% - var(--nh,0px));display:flex;align-items:center;justify-content:center}
+.slide{display:none;width:min(100vw,calc((100vh - var(--nh,0px))*16/9));aspect-ratio:16/9;position:relative;overflow:hidden;padding:4.6cqw 5.5cqw 4cqw;container-type:size;background:var(--paper);font-size:1.9cqw;line-height:1.38}
+.slide.on{display:block;animation:fin .55s ease both}
+@keyframes fin{from{opacity:0;transform:translateX(2cqw)}to{opacity:1;transform:none}}
+@keyframes rv{from{opacity:0;transform:translateY(1.6cqw)}to{opacity:1;transform:none}}
+.on .rv{animation:rv .6s cubic-bezier(.2,.7,.2,1) both}.on .rv:nth-child(2){animation-delay:.12s}.on .rv:nth-child(3){animation-delay:.24s}.on .rv:nth-child(4){animation-delay:.36s}.on .rv:nth-child(5){animation-delay:.48s}.on .rv:nth-child(6){animation-delay:.6s}
+.slide::before{content:"";position:absolute;left:5.5cqw;top:0;width:7cqw;height:.9cqw;background:var(--g2)}
+.slide.dark::before,.slide.photo::before{display:none}
+.eb{font-size:1.4cqw;letter-spacing:.3cqw;text-transform:uppercase;color:var(--g2);font-weight:700;margin:1.2cqw 0 .8cqw}
+.slide h2{font-family:var(--serif);font-size:4cqw;line-height:1.1;margin:0 0 2cqw;color:var(--dk);font-weight:700;letter-spacing:-.08cqw}
+.slide h2 em{font-style:italic;color:var(--g2)}
+.slide h3{font-size:2.1cqw;margin:0 0 .6cqw;color:var(--g);font-weight:700}
+.dark,.photo{color:#fff}.dark{background:radial-gradient(120% 120% at 85% 0%,#33384f 0%,var(--dk) 62%)}
+.dark h2,.photo h2{color:#fff}.dark h2 em,.photo h2 em{color:var(--y)}.dark .eb,.photo .eb{color:var(--y)}
+.photo{background-size:cover;background-position:center}.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(18,19,30,.95) 0%,rgba(18,19,30,.8) 46%,rgba(18,19,30,.18) 100%)}.photo>*{position:relative;z-index:1}
+.cr{position:absolute!important;right:2cqw;bottom:1.1cqw;font-size:1.05cqw;color:rgba(255,255,255,.55);z-index:2}
+ul{margin:.4cqw 0 0 0;padding:0;list-style:none}li{margin:.7cqw 0;padding-left:2cqw;position:relative}li::before{content:"";position:absolute;left:0;top:1cqw;width:1cqw;height:.22cqw;background:var(--g2)}
+.cols{display:grid;gap:2cqw}.c2{grid-template-columns:1fr 1fr}.c3{grid-template-columns:repeat(3,1fr)}.c4{grid-template-columns:repeat(4,1fr)}
+.box{background:#fff;border:0;border-top:.35cqw solid var(--g2);border-radius:0;padding:1.3cqw 1.6cqw;background:#fffaf1;box-shadow:none}
+.dark .box,.photo .box{background:rgba(255,255,255,.06);border-color:var(--y);box-shadow:none}
+.kp{background:transparent;border:0;border-top:.2cqw solid var(--dk);border-radius:0;text-align:center;padding:1.5cqw .8cqw;font-size:1.55cqw;color:var(--mut);box-shadow:none}
+.kp b{display:block;font-family:var(--serif);font-size:3.6cqw;color:var(--g2);line-height:1.1;font-weight:700;margin-bottom:.3cqw}
+.dark .kp,.photo .kp{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.2);color:#cfe6e4;box-shadow:none}.dark .kp b,.photo .kp b{color:var(--y)}
+.bignum{font-family:var(--serif);white-space:nowrap;font-size:8cqw;line-height:.95;font-weight:700;color:var(--g);letter-spacing:-.3cqw}.calc label{display:block;font-size:1.5cqw;color:var(--mut)}.calc input[type=range]{width:100%;accent-color:var(--g2)}.ok{color:#2e7d32}.ko{color:#c62828}
+.form{background:#fffaf1;border:.12cqw solid #d9cbb2;border-radius:0;overflow:hidden;box-shadow:none}.form .fh{display:flex;justify-content:space-between;align-items:center;background:var(--dk);color:#fff;padding:.7cqw 1.2cqw;font-weight:700;font-size:1.5cqw;letter-spacing:.1cqw}.form .fh i{font-style:normal;background:var(--y);color:#3b2f00;border-radius:2cqw;padding:.1cqw 1cqw;font-size:1.3cqw}.form table{box-shadow:none;border-radius:0}.form th{display:none}.form td{font-size:1.45cqw;padding:.6cqw 1cqw}.form td:first-child{background:var(--l);font-weight:700;width:34%}.chips{display:flex;flex-wrap:wrap;gap:.6cqw;padding:.9cqw 1cqw}.chips span{border:.12cqw solid var(--g2);border-radius:2cqw;padding:.2cqw 1cqw;font-size:1.35cqw;color:var(--g)}
+.ep td,.ep th{padding:.4cqw 1cqw;font-size:1.55cqw}.ep h2{margin-bottom:1.2cqw}
+.big td,.big th{padding:.9cqw 1.3cqw;font-size:2cqw}.big th{font-size:1.5cqw}.big td.pl{width:9%;font-family:var(--serif);font-weight:700;font-size:2.6cqw;color:var(--g2);text-align:center}
+.sm td,.sm th{padding:.38cqw .9cqw;font-size:1.5cqw}.sm th{font-size:1.3cqw}
+.slide .tl{position:absolute;right:3cqw;top:2.6cqw;height:4.4cqw;border-radius:.6cqw;box-shadow:0 .2cqw .8cqw rgba(0,0,0,.15)}.slide .ft{color:#7d7366!important;position:absolute;left:5.5cqw;bottom:1.4cqw;font-size:1.15cqw;color:#a39a8e;letter-spacing:.18cqw;text-transform:uppercase}
+.fl.lt>div{background:#fffaf1;color:var(--ink);border-top-color:var(--g2);box-shadow:0 .3cqw 1cqw rgba(33,28,25,.08)}.fl.lt b{color:var(--g2)}.fl.lt>i{color:var(--g2)}
+.lk{display:inline-block;margin:.3cqw .5cqw 0 0;padding:.3cqw 1cqw;border-radius:2cqw;background:var(--g2);color:#fff!important;font-size:1.25cqw;text-decoration:none;font-weight:700;font-family:Segoe UI,Arial,sans-serif;font-style:normal}
+.bignum small{font-size:3cqw;color:var(--mut);font-weight:600;letter-spacing:0}
+table{border-collapse:collapse;width:100%;background:transparent}
+td,th{padding:.85cqw 1.2cqw;font-size:1.7cqw;text-align:left;vertical-align:top;border-bottom:.1cqw solid #d9cbb2}th{background:transparent;color:var(--g2);font-weight:700;text-transform:uppercase;letter-spacing:.12cqw;font-size:1.35cqw;border-bottom:.25cqw solid var(--dk)}td.r,th.r{text-align:right}tr.t td{background:#f3dfb8;font-weight:800}tr:last-child td{border-bottom:0}
+.fl{display:flex;align-items:stretch;gap:.9cqw}.fl>div{flex:1;background:rgba(255,255,255,.05);border:0;border-top:.25cqw solid var(--y);border-radius:0;padding:1.3cqw 1.2cqw;font-size:1.65cqw;color:#d6ecea}.fl b{display:block;color:var(--y);font-size:2cqw;margin-bottom:.3cqw}.fl>i{align-self:center;font-style:normal;font-size:2.6cqw;color:var(--y)}
+.da{display:grid;grid-template-columns:1fr 1fr;gap:1.3cqw}.da>div{background:#fffaf1;border-radius:0;padding:0 1.6cqw 1cqw;font-size:1.65cqw;box-shadow:none;overflow:hidden}
+.da h3{margin:0 -1.6cqw .7cqw;padding:.7cqw 1.6cqw;color:#fff;font-size:1.9cqw;font-family:var(--serif)}.da .f h3{background:#2e7d32}.da .d h3{background:#ef6c00}.da .o h3{background:#1565c0}.da .a h3{background:#c62828}
+.da li{margin:.35cqw 0;padding-left:1.6cqw}.da li::before{background:#9ab;width:.7cqw;height:.7cqw;top:.7cqw}
+img.fit{max-width:100%;max-height:100%;border-radius:1cqw;box-shadow:0 1cqw 3cqw rgba(0,0,0,.28)}
+.logo{height:8.5cqw;background:#fff;border-radius:1.2cqw;padding:.9cqw}
+.lead{font-size:2.5cqw;line-height:1.3;margin:0}
+.q{font-family:var(--serif);font-size:3.2cqw;line-height:1.25;font-weight:400;font-style:italic;color:var(--dk)}.q::before{content:"“";color:var(--y);font-size:6cqw;line-height:0;vertical-align:-1.8cqw;margin-right:.4cqw}
+.pn{position:absolute;right:2cqw;bottom:1.2cqw;font-size:1.3cqw;color:#8aa;z-index:3}.dark .pn,.photo .pn{color:rgba(255,255,255,.55)}
+#bar{position:fixed;left:0;top:0;height:.45vh;min-height:3px;background:linear-gradient(90deg,var(--g2),var(--y));z-index:20;transition:width .4s}
+#notes{position:fixed;left:0;right:0;bottom:0;height:var(--nh,0px);background:#14161f;color:#e6f2f2;overflow:auto;padding:0 2vw;font-size:clamp(14px,1.5vw,20px);line-height:1.5}
+#notes .in{padding:10px 0;max-width:1200px;margin:auto}#notes b{color:var(--y)}
+#hud{position:fixed;top:8px;right:10px;color:#cfe;font-size:13px;z-index:9;background:rgba(0,0,0,.5);padding:4px 11px;border-radius:14px;transition:opacity .5s}#hud.h{opacity:0}#hud a{color:#ffd24a}
+@page{size:297mm 167mm;margin:0}#dbtn{position:fixed;left:10px;bottom:10px;z-index:30;font:600 13px Segoe UI,Arial,sans-serif;background:#e6a82a;color:#2a1c00;border:0;border-radius:16px;padding:6px 14px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.4)}#dbtn:hover{background:#f3bd4a}
+#dp{position:fixed;left:0;top:0;bottom:0;width:min(440px,92vw);background:#14161f;color:#e8ecf4;z-index:40;transform:translateX(-102%);transition:transform .25s;overflow:auto;padding:18px 20px;box-shadow:4px 0 24px rgba(0,0,0,.5);font-family:Segoe UI,Arial,sans-serif}#dp.on{transform:none}#dp h3{margin:16px 0 6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#e6a82a}#dp a{display:block;color:#fff;text-decoration:none;padding:8px 10px;border-radius:8px;background:rgba(255,255,255,.07);margin:4px 0;font-size:15px}#dp a:hover{background:rgba(255,255,255,.16)}#dp a small{display:block;color:#aab4c8;font-size:12px}#dp .x{float:right;background:none;border:0;color:#fff;font-size:22px;cursor:pointer}#dp .t{font-size:18px;font-weight:700}
+@media print{#dbtn,#dp{display:none!important}html,body{background:#fff;height:auto}#stage{position:static;display:block;height:auto}.slide{display:block!important;width:100%;height:100vh;page-break-after:always;aspect-ratio:auto;animation:none!important}.rv{animation:none!important}#notes,#hud,#bar{display:none!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<div id="bar"></div>
+<div id="hud"><span id="cnt"></span> · ←/→ · F pantalla completa · N guió · T temporitzador <span id="tm"></span> · <a href="../entrega-02/">Dossier</a></div>
+<div id="stage">
+<section class="slide photo on" data-t="0:25 · Presentació comercial" style="background-image:url(img/hero.jpg)">
+ <img class="logo rv" src="img/logo_c.png" alt="Trescamins">
+ <p class="eb rv" style="margin-top:4cqw">Travessa guiada · Còrsega</p>
+ <h2 class="rv" style="font-size:9.5cqw;margin:0 0 1cqw;line-height:1">GR20 <em>Nord</em></h2>
+ <p class="lead rv" style="max-width:58cqw">De Calenzana a Vizzavona, en 9 etapes pel GR20 oficial. <b style="color:var(--y)">Tot reservat. Només has de caminar.</b></p>
+ <div class="cols c4 rv" style="margin-top:3.4cqw;max-width:80cqw"><div class="kp"><b>2–11 set</b>de 2027</div><div class="kp"><b>9 dies</b>de marxa</div><div class="kp"><b>5 a 8</b>persones amb guia</div><div class="kp"><b>1.270 €</b>tot inclòs</div></div>
+ <div class="cr">Foto: Rémih, CC BY-SA 4.0, Wikimedia Commons</div>
+ <div class="notes" hidden><b>Part comercial (uns 40 segons).</b> Em poso davant d’un grup de clients. El GR20 és la travessa de muntanya més mítica d’Europa i una de les més difícils d’organitzar: refugis que s’omplen mesos abans, reserves en una plataforma del Parc, menjars i desplaçaments. Trescamins ho resol tot: el client només ha de caminar. Són 9 etapes oficials, del 2 a l’11 de setembre de 2027, en un grup de 5 a 8 persones amb un guia titulat, per 1.270 € tot inclòs.</div>
+</section>
+
+<section class="slide" data-t="0:35 · Ruta, preu i per què Trescamins">
+ <p class="eb rv">Presentació comercial</p>
+ <h2 class="rv" style="font-size:3.4cqw;margin-bottom:1.4cqw">La ruta oficial <em>sencera</em>, sense maldecaps</h2>
+ <div class="cols" style="grid-template-columns:30% 1fr;gap:2.4cqw;align-items:start">
+  <img class="fit rv" src="img/map_all_c.png" alt="Mapa del GR20 Nord">
+  <div><div class="cols c3 rv" style="gap:1.2cqw"><div class="kp"><b>≈ 92 km</b>9 etapes</div><div class="kp"><b>≈ 7.000 m</b>de pujada</div><div class="kp"><b>2.607 m</b>punt més alt</div></div>
+  <div class="cols c2" style="margin-top:1.4cqw;gap:1.4cqw"><div class="box rv" style="font-size:1.6cqw"><h3>El preu inclou</h3>Guia titulat · 9 nits (refugis, gîte i tenda) · esmorzar, pícnic i sopar · taxi Calvi–Calenzana · assegurança de RC, accidents i rescat.</div>
+  <div class="box rv" style="font-size:1.6cqw"><h3>No inclou</h3>Vols o ferri fins a Calvi i tornada des de Vizzavona · begudes · assegurança de cancel·lació · material personal.</div></div></div></div>
+ <div class="cols c4 rv" style="margin-top:1.6cqw;gap:1.2cqw"><div class="kp" style="font-size:1.5cqw"><b style="font-size:2cqw">Grups petits</b>5 a 8 persones</div><div class="kp" style="font-size:1.5cqw"><b style="font-size:2cqw">Seguretat amb mètode</b>plans per etapa</div><div class="kp" style="font-size:1.5cqw"><b style="font-size:2cqw">Empresa en regla</b>contracte i garantia</div><div class="kp" style="font-size:1.5cqw"><b style="font-size:2cqw">Un sol interlocutor</b>català i castellà</div></div>
+ <div class="notes" hidden><b>Part comercial (uns 35 segons).</b> La ruta oficial sencera: uns 92 quilòmetres i uns 7.000 metres de pujada, amb el punt més alt a 2.607 metres. El preu inclou guia titulat, nou nits, tots els àpats, el taxi d’arribada i l’assegurança; no inclou el viatge fins a Calvi. I quatre raons per triar-nos: grups petits, seguretat amb mètode, una empresa en regla amb contracte i garantia d’insolvència, i un sol interlocutor, en català i castellà. <b>Aquí tanco la part comercial i passo al guia.</b></div>
+</section>
+
+<section class="slide dark" data-t="0:30 · Explicació al guia">
+ <p class="eb rv">Part tècnica · Explicació al guia</p>
+ <h2 class="rv">Ja ho hem venut. <em>Ara et passo el dossier.</em></h2>
+ <p class="lead rv" style="color:#d6ecea;max-width:80cqw;font-size:2.2cqw">Amb aquesta explicació i el dossier tècnic pots preparar i conduir el trekking. Et mostro on és cada cosa:</p>
+ <div class="fl rv" style="margin-top:2.4cqw;flex-wrap:wrap"><div><b>1</b>Itinerari i etapes</div><div><b>2</b>Mapes, tracks i waypoints</div><div><b>3</b>Càlcul de temps</div><div><b>4</b>Una etapa en detall</div><div><b>5</b>Punts clau i riscos</div></div>
+ <div class="fl rv" style="margin-top:1.2cqw;flex-wrap:wrap"><div><b>6</b>Plans A, A+, B i C</div><div><b>7</b>Llindars de decisió</div><div><b>8</b>Logística i transports</div><div><b>9</b>Abandonaments</div><div><b>10</b>Emergències</div></div>
+ <p class="rv" style="margin-top:2.4cqw"><a class="lk" href="../entrega-02/" target="_blank" rel="noopener" style="background:var(--y);color:#2a1c00!important">Obre el dossier tècnic ↗</a></p>
+ <div class="notes" hidden><b>Passo a la part tècnica.</b> Imagineu que el trekking ja s’ha venut i heu contractat un guia: sóc jo qui li envia el dossier. No el llegiré: us diré què és important i on trobar cada dada. Tinc el dossier obert i les eines al botó de baix a l’esquerra per si he de compartir pantalla.</div>
+</section>
+
+<section class="slide" data-t="0:40 · Itinerari i etapes">
+ <p class="eb rv">01 · Itinerari</p>
+ <h2 class="rv" style="font-size:3.3cqw;margin-bottom:1cqw">9 etapes, <em>92,4 km</em> i 55 h 35 de marxa</h2>
+ <table class="sm rv" style="font-size:1.3cqw"><tr><th>Dia</th><th>Etapa</th><th class="r">km</th><th class="r">+ m</th><th class="r">– m</th><th class="r">Marxa</th><th>Sortida → arribada</th><th>Nit</th></tr>
+ <tr><td>1</td><td>Calenzana → Ortu di u Piobbu</td><td class="r">11,4</td><td class="r">1.270</td><td class="r">35</td><td class="r">6 h 30</td><td>8:00 → 15:25</td><td>Ortu · tenda del Parc</td></tr><tr><td>2</td><td>Ortu → Bocca di Pisciaghja → Carrozzu</td><td class="r">7,4</td><td class="r">550</td><td class="r">800</td><td class="r">6 h 40</td><td>7:30 → 15:05</td><td>Refugi de Carrozzu</td></tr><tr><td>3</td><td>Carrozzu → Spasimata → Asco Stagnu</td><td class="r">4,9</td><td class="r">765</td><td class="r">610</td><td class="r">5 h 15</td><td>7:30 → 13:50</td><td>Refugi d’Ascu Stagnu</td></tr><tr class="t"><td>4</td><td>Asco Stagnu → Pointe des Éboulis → Tighjettu</td><td class="r">8,5</td><td class="r">1.215</td><td class="r">950</td><td class="r">7 h 35</td><td>7:00 → 15:30</td><td>Refugi de Tighjettu</td></tr><tr><td>5</td><td>Tighjettu → Ciottulu → Col de Vergio</td><td class="r">15,0</td><td class="r">655</td><td class="r">870</td><td class="r">7 h 10</td><td>7:30 → 15:55</td><td>Castel di Vergio · gîte</td></tr><tr><td>6</td><td>Vergio → Bocca a Reta → Manganu</td><td class="r">16,6</td><td class="r">575</td><td class="r">440</td><td class="r">6 h 30</td><td>7:30 → 15:05</td><td>Refugi de Manganu</td></tr><tr class="t"><td>7</td><td>Manganu → Brèche de Capitello → Petra Piana</td><td class="r">8,4</td><td class="r">770</td><td class="r">530</td><td class="r">5 h 15</td><td>8:00 → 14:30</td><td>Refugi de Petra Piana</td></tr><tr><td>8</td><td>Petra Piana → passarel·la de Tolla → L’Onda</td><td class="r">10,1</td><td class="r">525</td><td class="r">940</td><td class="r">5 h 00</td><td>8:30 → 13:40</td><td>Refugi de l’Onda</td></tr><tr><td>9</td><td>L’Onda → Punta Muratello → Vizzavona</td><td class="r">10,2</td><td class="r">705</td><td class="r">1.185</td><td class="r">5 h 40</td><td>8:00 → 14:35</td><td>Final · Vizzavona</td></tr>
+ <tr class="t"><td></td><td>Total</td><td class="r">92,4</td><td class="r">7.025</td><td class="r">6.355</td><td class="r">55 h 35</td><td></td><td></td></tr></table>
+ <p class="rv" style="margin:.8cqw 0 0;font-size:1.4cqw;color:var(--mut)">Dia 0 (dj 2/9): trobada a Calvi (estació) a les 15:00, taxi a Calenzana, presentació i sopar. En groc, els dies de més exigència (4 i 7). <a class="lk" href="../entrega-02/#resum" target="_blank" rel="noopener">Dossier: calendari i resum ↗</a></p>
+ <div class="notes" hidden><b>On és:</b> a la primera pàgina del dossier, «Calendari i resum de les etapes». Cada etapa té distància, pujada, baixada, temps de marxa, hora de sortida i d’arribada, i on es dorm. Són 92,4 quilòmetres i 55 hores i 35 minuts de marxa. Els dies 4 i 7 són els més exigents. Les sortides són entre les 7:00 i les 8:30 i les arribades, entre les 13:40 i les 15:55, sempre abans del límit de les 17:30.</div>
+</section>
+
+<section class="slide" data-t="0:40 · Mapes, tracks i waypoints">
+ <p class="eb rv">02 · Mapes, tracks i waypoints</p>
+ <h2 class="rv" style="font-size:3.3cqw;margin-bottom:1.2cqw">On és <em>cada cosa</em></h2>
+ <div class="cols" style="grid-template-columns:34% 1fr;gap:2.4cqw;align-items:start">
+  <img class="fit rv" src="img/map_all_c.png" alt="Mapa del GR20 Nord">
+  <div>
+   <div class="box rv" style="font-size:1.6cqw"><h3>Mapa interactiu</h3>Pla A de cada dia, Pla A+ (verd), Pla C a peu (vermell) i taxi (gris). Capes de cobertura mòbil (ARCEP) i previsió. <a class="lk" href="../entrega-02/#mapa" target="_blank" rel="noopener">Obre el mapa ↗</a></div>
+   <div class="box rv" style="font-size:1.6cqw;margin-top:1.1cqw"><h3>22 arxius GPX</h3>Ruta completa · 9 etapes del Pla A (<i>D4_PlaA_AscoStagnu-Tighjettu.gpx</i>) · 7 Plans C · 3 Plans A+ · waypoints. <a class="lk" href="../entrega-02/#gpx" target="_blank" rel="noopener">Taula de GPX ↗</a> <a class="lk" href="../entrega-02/docs/Gonzalez_Albert_Entrega_02_GPX.zip" target="_blank" rel="noopener">ZIP ↗</a></div>
+   <div class="box rv" style="font-size:1.6cqw;margin-top:1.1cqw"><h3>Waypoints</h3>Refugis, colls i cims amb nom, cota i coordenades en UTM 32T (ETRS89) i en graus. <a class="lk" href="../entrega-02/#waypoints" target="_blank" rel="noopener">Taula de waypoints ↗</a></div></div></div>
+ <div class="notes" hidden><b>On trobar mapes, tracks i waypoints.</b> El mapa interactiu és al dossier, a la secció «Mapa»: cada dia amb el seu color, el Pla A+ en verd, el Pla C a peu en vermell i els taxis en gris, amb capa de cobertura mòbil. Els tracks són 22 arxius GPX: la ruta completa, una per etapa, set Plans C, tres Plans A+ i els waypoints; estan en una taula i en un ZIP. I els waypoints, amb cota i coordenades UTM 32T, són a la darrera secció. <b>Aquí puc compartir pantalla i obrir el mapa.</b></div>
+</section>
+
+<section class="slide" data-t="0:40 · Càlcul de distàncies, desnivells i temps">
+ <p class="eb rv">03 · Com s’han calculat les dades</p>
+ <h2 class="rv" style="font-size:3.3cqw;margin-bottom:1.2cqw">Distàncies, desnivells i <em>temps de marxa</em></h2>
+ <div class="cols" style="grid-template-columns:1fr 1fr;gap:2.4cqw;align-items:start">
+  <div>
+   <div class="box rv" style="font-size:1.65cqw"><h3>Distància i desnivell</h3>Dels tracks de cada etapa (OpenStreetMap) amb les cotes del model d’elevació EU-DEM; els punts clau (refugis, colls i cims) estan situats sobre el track.</div>
+   <div class="box rv" style="font-size:1.65cqw;margin-top:1.1cqw"><h3>Temps de cada tram</h3><b>14 min/km</b> + <b>0,18 min</b> per metre de pujada + <b>0,11 min</b> per metre de baixada, ajustat al terreny i arrodonit a 5 min.</div>
+   <div class="box rv" style="font-size:1.65cqw;margin-top:1.1cqw"><h3>Parades i hora límit</h3>10 min entre trams i 45 min de dinar. <b>Hora límit de sortida = 18:00 – temps de marxa que queda</b> fins al refugi.</div></div>
+  <div class="rv"><div style="font-size:1.4cqw;letter-spacing:.12cqw;text-transform:uppercase;color:var(--g2);font-weight:700;margin-bottom:.6cqw">Exemple · dia 4, Asco Stagnu → Pointe des Éboulis</div>
+   <table class="sm"><tr><th>Dada del tram</th><th class="r">Càlcul</th></tr><tr><td>5,12 km</td><td class="r">≈ 72 min</td></tr><tr><td>+1.200 m de pujada</td><td class="r">≈ 216 min</td></tr><tr><td>–60 m de baixada</td><td class="r">≈ 7 min</td></tr><tr class="t"><td>Total teòric</td><td class="r">≈ 295 min</td></tr><tr><td>Al dossier (terreny i arrodoniment)</td><td class="r"><b>5 h 00</b></td></tr></table>
+   <p style="margin:1cqw 0 0;font-size:1.5cqw;color:var(--mut)">Sortida 7:00 + 5 h = arribada 12:00 · parada de 45 min · sortida 12:45 · <b>hora límit 15:25</b>. <a class="lk" href="../entrega-02/#d4" target="_blank" rel="noopener">Veure la taula del dia 4 ↗</a></p></div></div>
+ <div class="notes" hidden><b>Com ho he calculat.</b> Les distàncies i els desnivells surten dels tracks de cada etapa, a partir de dades obertes, amb les cotes d’un model d’elevació. El temps de cada tram el calculo amb un model: uns 14 minuts per quilòmetre més 0,18 minuts per cada metre de pujada i 0,11 per cada metre de baixada, ajustat al terreny i arrodonit a cinc minuts. A l’exemple del dia 4, 5,12 quilòmetres i 1.200 metres de pujada donen uns 295 minuts, i el dossier hi posa 5 hores perquè hi afegeix l’ajust del terreny i arrodoneix. Les parades són 10 minuts i 45 de dinar, i l’hora límit de sortida és les 18:00 menys el temps que queda.</div>
+</section>
+
+<section class="slide" data-t="0:45 · Una etapa en detall">
+ <p class="eb rv">04 · Una etapa en detall · Dia 4</p>
+ <h2 class="rv" style="font-size:3.3cqw;margin-bottom:1cqw">Asco Stagnu → Pointe des Éboulis → <em>Tighjettu</em></h2>
+ <div class="cols" style="grid-template-columns:1.25fr 1fr;gap:2.2cqw;align-items:start">
+  <div><table class="sm rv" style="font-size:1.4cqw"><tr><th>Punt</th><th class="r">Cota</th><th class="r">Dist.</th><th class="r">Temps</th><th class="r">Arribada</th><th class="r">Sortida</th><th class="r">Hora límit</th></tr>
+  <tr><td>0 · Refugi d’Ascu Stagnu</td><td class="r">1.422</td><td class="r">0,00</td><td class="r">—</td><td class="r">—</td><td class="r">7:00</td><td class="r">10:25</td></tr>
+  <tr class="t"><td>1 · Pointe des Éboulis</td><td class="r">2.607</td><td class="r">5,12</td><td class="r">5:00</td><td class="r">12:00</td><td class="r">12:45</td><td class="r">15:25</td></tr>
+  <tr><td>2 · Bocca Crucetta</td><td class="r">2.450</td><td class="r">0,88</td><td class="r">0:35</td><td class="r">13:20</td><td class="r">13:30</td><td class="r">16:00</td></tr>
+  <tr><td>3 · Refugi de Tighjettu</td><td class="r">1.683</td><td class="r">2,53</td><td class="r">2:00</td><td class="r">15:30</td><td class="r">—</td><td class="r">18:00</td></tr></table>
+  <div class="box rv" style="margin-top:1.2cqw;font-size:1.5cqw"><b>Decisió:</b> pujar a la Pointe només abans de les 13:00 (risc de tempesta). <b>Aigua:</b> rierol de Tighjettu i font de Bocca Crucetta; carregar 3 L. <b>Pas:</b> cadenes i passamans, pedra solta i tram llarg exposat al vent. <b>Pla A+:</b> Monte Cinto (2.706 m) o Capu Falu (2.540 m). <a class="lk" href="../entrega-02/#d4" target="_blank" rel="noopener">Dossier: dia 4 ↗</a></div></div>
+  <div class="rv"><img class="fit" src="img/profile_d4.png" alt="Perfil del dia 4" style="width:100%;box-shadow:none;border:.12cqw solid #d9cbb2"><img class="fit" src="img/map_d4_c.png" alt="Mapa del dia 4" style="width:100%;margin-top:1.1cqw;max-height:26cqw;object-fit:contain"></div></div>
+ <div class="notes" hidden><b>Tots els dies tenen la mateixa fitxa</b>; us ensenyo el dia 4 perquè és el més exigent. Té una taula de punts amb cota, distància, desnivell, temps del tram, hora d’arribada, parada, hora de sortida i, sobretot, l’<b>hora límit de sortida</b> de cada punt, que és la que fa servir el guia per decidir. A sota, la decisió del dia: pujar a la Pointe des Éboulis només abans de les 13:00 per risc de tempesta, on omplir aigua i quins passos tenen cadenes. I també hi ha els plans A, A+, B i C d’aquest dia, el mapa i el perfil. <b>Aquí puc obrir el dossier pel dia 4.</b></div>
+</section>
+
+<section class="slide" data-t="0:45 · Punts clau i riscos">
+ <p class="eb rv">05 · Punts clau, etapes complexes i riscos</p>
+ <h2 class="rv" style="font-size:3.3cqw;margin-bottom:1.2cqw">Què vigilar <em>i quan</em></h2>
+ <div class="cols" style="grid-template-columns:1fr 1.15fr;gap:2.4cqw;align-items:start">
+  <div class="rv"><h3 style="font-size:2.1cqw">Etapes més complexes</h3>
+   <table class="sm" style="font-size:1.5cqw"><tr><td><b>Dia 1</b></td><td>+1.270 m; sortida de Calenzana abans de les 11:00 i calor</td></tr><tr class="t"><td><b>Dia 4</b></td><td>Pointe des Éboulis 2.607 m · cadenes · 7 h 35</td></tr><tr><td><b>Dies 5 i 6</b></td><td>Les més llargues: 15,0 i 16,6 km</td></tr><tr class="t"><td><b>Dia 7</b></td><td>Brèche de Capitello · cadenes i escales</td></tr><tr><td><b>Dia 8</b></td><td>Passarel·la de Tolla · torrents amb pluja</td></tr></table></div>
+  <div class="rv"><h3 style="font-size:2.1cqw">Riscos identificats</h3>
+   <table class="sm" style="font-size:1.45cqw"><tr><th>Risc</th><th>On i com es gestiona</th></tr><tr><td>Tempestes</td><td>Risc a la tarda; no pujar cims amb tempesta anunciada</td></tr><tr><td>Caiguda de pedres</td><td>Dies 2, 3, 4 i 7: distància entre persones</td></tr><tr><td>Cadenes i passamans</td><td>Dies 3, 4 i 7; relliscosos amb pluja</td></tr><tr><td>Calor i aigua</td><td>Dies 1 a 3 i 7: calcular litres per etapa</td></tr><tr><td>Genolls</td><td>Dies 2, 4 i 9: bastons i ritme controlat</td></tr><tr><td>Incendis</td><td>Foc prohibit fins al 30/9; mapa de risc diari</td></tr><tr><td>Comunicacions</td><td>Cobertura inestable: pactar protocol abans de sortir</td></tr></table></div></div>
+ <p class="rv" style="margin:.8cqw 0 0;font-size:1.4cqw"><a class="lk" href="../entrega-02/#perills" target="_blank" rel="noopener">Dossier: detecció de perills ↗</a> <a class="lk" href="../entrega-02/#d7" target="_blank" rel="noopener">Dossier: dia 7 ↗</a></p>
+ <div class="notes" hidden><b>Punts clau i riscos.</b> El dia 1 és la pujada més llarga i s’ha de sortir abans de les 11:00 per norma del Parc. El dia 4 té el punt més alt i passos amb cadenes. Els dies 5 i 6 són els més llargs. El dia 7 té la Brèche de Capitello, amb cadenes i escales. I el dia 8, la passarel·la de Tolla, amb torrents si plou. Els riscos són a la taula de «Detecció de perills», amb els dies afectats: tempestes, caiguda de pedres, cadenes, calor i aigua, genolls, incendis i comunicacions.</div>
+</section>
+
+<section class="slide" data-t="0:50 · Plans A, A+, B i C">
+ <p class="eb rv">06 · Plans de cada etapa</p>
+ <h2 class="rv" style="font-size:3.3cqw;margin-bottom:1.2cqw">Quatre plans i <em>quan s’activen</em></h2>
+ <div class="cols c4" style="gap:1.4cqw">
+  <div class="box rv" style="font-size:1.5cqw"><h3 style="font-size:3cqw;color:var(--g2)">A</h3><b>Ruta oficial.</b> És el pla per defecte de cada dia.</div>
+  <div class="box rv" style="font-size:1.5cqw"><h3 style="font-size:3cqw;color:var(--g2)">A+</h3><b>Ampliació opcional</b> amb bon temps i el grup a l’hora: Monte Cinto i Capu Falu (dia 4) i Monte d’Oro (dia 9). Ho decideix el guia al cim.</div>
+  <div class="box rv" style="font-size:1.5cqw"><h3 style="font-size:3cqw;color:var(--g2)">B</h3><b>Mateix itinerari i mateix refugi.</b> En previsió de tempesta es <b>surt a l’hora que permeti evitar-la</b>, segons la previsió o els guardes. No hi ha hora fixa.</div>
+  <div class="box rv" style="font-size:1.5cqw"><h3 style="font-size:3cqw;color:var(--g2)">C</h3><b>Només força major:</b> tancament per incendi, tempesta o pas impracticable, o client que s’incorpora tard o abandona. A peu fins a la carretera, taxi i enllaç amb l’etapa següent.</div></div>
+ <div class="cols c2" style="margin-top:1.4cqw;gap:1.6cqw"><div class="box rv" style="font-size:1.55cqw"><b>Principi:</b> arribar sempre al refugi de destí; el guia adapta l’horari. El cansament, la pluja moderada o un retard menor <b>no</b> són Pla C.</div>
+ <div class="box rv" style="font-size:1.55cqw"><b>Lesió greu = no és Pla C:</b> es crida el rescat (112 / PGHM). Hi ha 7 Plans C (dies 1, 2, 3, 4, 5, 7 i 8); els dies 6 i 9 no en tenen. <a class="lk" href="../entrega-02/#plansc" target="_blank" rel="noopener">Plans C ↗</a> <a class="lk" href="../entrega-02/#principi" target="_blank" rel="noopener">Principi de gestió ↗</a></div></div>
+ <div class="notes" hidden><b>Plans.</b> A és la ruta oficial. A+ són ampliacions opcionals amb bon temps. B no canvia ni l’itinerari ni el refugi: si es prevé tempesta, el guia surt a l’hora que permeti evitar-la, segons la previsió o el que digui el guarda; no hi ha hora fixa. C només s’activa per força major: tancament per incendi, una tempesta o un pas impracticable, o un client que s’incorpora tard o ha d’abandonar; llavors es va a peu fins a la carretera i es continua en taxi. Una lesió greu no és Pla C: es crida el rescat. I el cansament o un retard menor es gestionen amb l’horari, no amb un Pla C.</div>
+</section>
+
+<section class="slide" data-t="0:45 · Llindars de decisió">
+ <p class="eb rv">07 · Criteris i llindars de decisió</p>
+ <h2 class="rv" style="font-size:3.3cqw;margin-bottom:1cqw">Quan es gira o es canvia de pla</h2>
+ <table class="sm rv" style="font-size:1.4cqw"><tr><th style="width:15%">Condició</th><th style="width:38%">Llindar</th><th>Decisió</th></tr>
+ <tr><td>Activitat elèctrica</td><td>Llamp o tro a menys de 30 s (≈ 10 km), o tempesta que arribarà abans del refugi</td><td>No s’entra a crestes, colls ni cims; es baixa a una zona protegida</td></tr>
+ <tr><td>Visibilitat</td><td>Menys de 50 m en trams exposats</td><td>No es continua; es gira o s’espera</td></tr>
+ <tr><td>Vent</td><td>Ràfegues de més de 60 km/h a les crestes</td><td>No es creua la cresta ni la Brèche</td></tr>
+ <tr><td>Pluja i roca mullada</td><td>Pluja persistent als passos amb cadenes; torrents que creixen</td><td>No s’entra als passos ni es creuen torrents amb cabal fort</td></tr>
+ <tr><td>Calor</td><td>Més de 32 °C (dies 1 i 9)</td><td>Sortida d’hora, ombra i 2,5–3 L d’aigua</td></tr>
+ <tr><td>Ritme</td><td>Més de 45 min de retard, o no es pot sortir abans de l’hora límit</td><td>Es reavalua; s’avisa el refugi de destí</td></tr>
+ <tr><td>Estat del grup</td><td>Hipotèrmia, esgotament o confusió</td><td>Es para; si no millora en 30 min, Pla C o rescat</td></tr></table>
+ <div class="cols c2" style="margin-top:1.2cqw;gap:1.6cqw"><div class="box rv" style="font-size:1.45cqw"><b>Hores:</b> arribada desitjada ≤ 17:30 · límit per al sopar 18:00 · hora límit de cada punt = 18:00 – temps que queda.</div><div class="box rv" style="font-size:1.45cqw"><b>Previsió:</b> a 10, 3 i 1 dia i cada matí (Météo-France, Windy, Meteoblue). <a class="lk" href="../entrega-02/#llindars" target="_blank" rel="noopener">Llindars ↗</a> <a class="lk" href="../entrega-02/#criteris" target="_blank" rel="noopener">Criteris ↗</a></div></div>
+ <div class="notes" hidden><b>Quan activar cada pla.</b> No decideixo a ull: tinc llindars escrits. Si el tro és a menys de 30 segons, no pujo a una cresta. Amb menys de 50 metres de visibilitat en un tram exposat, no continuo. Amb més de 60 quilòmetres per hora de vent no creuo la cresta. Amb pluja persistent no entro als passos amb cadenes. Els criteris de temps són que s’ha d’arribar abans de les 17:30 i que el límit per al sopar són les 18:00; l’hora límit de sortida de cada punt és les 18:00 menys el temps que queda. La previsió es consulta a 10, 3 i 1 dia i cada matí.</div>
+</section>
+
+<section class="slide" data-t="0:40 · Logística, allotjaments i transports">
+ <p class="eb rv">08 · Logística, allotjaments i transports</p>
+ <h2 class="rv" style="font-size:3.3cqw;margin-bottom:1.2cqw">Tot reservat <em>i amb contacte</em></h2>
+ <div class="cols c3" style="gap:1.6cqw;align-items:start">
+  <div class="box rv" style="font-size:1.85cqw"><h3>Allotjaments</h3><b>Refugis del Parc</b> (Carrozzu, Asco, Tighjettu, Manganu, Petra Piana, L’Onda) i tenda d’Ortu: tot a <i>pnr-resa.corsica</i>; llit garantit fins a les 19:00.<br><b>Castel di Vergio:</b> gîte de 10 places, reserva directa.<br><b>Calenzana:</b> gîte municipal (30 places), dia 0.<br>Esmorzar, pícnic i sopar es demanen al guarda.</div>
+  <div class="box rv" style="font-size:1.85cqw"><h3>Transports</h3><b>Arribada:</b> trobada a Calvi (15:00) i taxi a Calenzana, <b>2 vehicles</b> per a 9 persones; reconfirmar 24 h abans.<br><b>Tornada:</b> tren des de Vizzavona a Ajaccio, Bastia o Calvi.<br><b>Plans C:</b> taxi principal i alternatiu per dia; si falla, el grup espera al contacte local i el gestor busca un minibús.</div>
+  <div class="box rv" style="font-size:1.85cqw"><h3>Revisió de dades</h3><b>T–90 dies:</b> reserves, tarifes i taxis.<br><b>T–30:</b> confirmació de reserves i contactes.<br><b>T–10:</b> previsió, estat del grup i material.<br><b>T–1:</b> previsió final, risc d’incendi, taxis, inReach i bateries.</div></div>
+ <p class="rv" style="margin:1.2cqw 0 0;font-size:1.4cqw"><a class="lk" href="../entrega-02/#logistica" target="_blank" rel="noopener">Dossier: logística i contactes ↗</a> <a class="lk" href="../entrega-02/#taxis-c" target="_blank" rel="noopener">Taxis dels Plans C ↗</a> <a class="lk" href="../entrega-02/#revisio" target="_blank" rel="noopener">Revisió de dades ↗</a></p>
+ <div class="notes" hidden><b>Logística.</b> Les reserves les fa i les paga l’empresa: refugis del Parc a la plataforma oficial, el gîte de Castel di Vergio i el de Calenzana. El dia 0 és la trobada a Calvi a les 15:00 i taxi a Calenzana, amb dos vehicles perquè són nou persones. La tornada la fa cada client en tren. Per als Plans C hi ha taxi principal i alternatiu, i si no n’hi ha, un minibús. I hi ha una revisió de dades a 90, 30, 10 i 1 dia de la sortida. Tots els contactes són a la taula de «Logística, reserves i contactes».</div>
+</section>
+
+<section class="slide" data-t="0:35 · Abandonaments i incidències">
+ <p class="eb rv">09 · Abandonaments i incidències</p>
+ <h2 class="rv" style="font-size:3.3cqw;margin-bottom:1cqw">Mai sol per la muntanya</h2>
+ <table class="sm rv" style="font-size:1.8cqw"><tr><th style="width:22%">Situació</th><th>Què es fa</th></tr>
+ <tr><td>Cansament o retard</td><td>El guia redueix el ritme i adapta l’horari; si se supera l’hora límit d’un punt, avisa el refugi de destí.</td></tr>
+ <tr><td>Lesió lleu</td><td>Primers auxilis, repartir el pes de la motxilla, bastons i ritme lent; es reavalua al refugi.</td></tr>
+ <tr><td>Lesió o malaltia greu</td><td><b>No és Pla C:</b> 112 / PGHM (o inReach SOS sense cobertura); el guia protegeix el grup fins que arriba el rescat.</td></tr>
+ <tr class="t"><td>Client que abandona</td><td>Surt en taxi pel punt de carretera més proper (Calenzana, Asco Stagnu, Castel di Vergio o Vizzavona). Baixada anticipada a peu només amb bona meteorologia, autonomia i un <b>guia d’evacuació extern</b>.</td></tr>
+ <tr class="t"><td>Client que s’incorpora tard</td><td>El gestor organitza el taxi; s’incorpora a Calenzana (dia 1), Asco Stagnu (dia 4) o Castel di Vergio (dia 6). No fa cap tram sol.</td></tr></table>
+ <p class="rv" style="margin:.8cqw 0 0;font-size:1.4cqw"><a class="lk" href="../entrega-02/#client-abandona" target="_blank" rel="noopener">Protocol d’abandonament ↗</a> <a class="lk" href="../entrega-02/#client-incorpora" target="_blank" rel="noopener">Protocol d’incorporació ↗</a> <a class="lk" href="../entrega-02/#lesio-lleu" target="_blank" rel="noopener">Lesió lleu ↗</a></p>
+ <div class="notes" hidden><b>Abandonaments.</b> El principi és que cap client baixa sol per la muntanya. Un client que abandona surt en taxi pel punt de carretera més proper: Calenzana, Asco Stagnu, Castel di Vergio o Vizzavona; només es baixa a peu abans pel Pla C si hi ha bona meteorologia, la persona és autònoma i l’acompanya un guia d’evacuació d’una empresa externa. Un client que s’incorpora tard ho fa amb taxi pel proper punt de carretera. I una lesió greu no és un Pla C: es crida el rescat.</div>
+</section>
+
+<section class="slide" data-t="0:40 · Emergències i comunicacions">
+ <p class="eb rv">10 · Emergències i comunicacions</p>
+ <h2 class="rv" style="font-size:3.3cqw;margin-bottom:1.2cqw">On trobar què fer <em>davant d’una emergència</em></h2>
+ <div class="fl lt rv" style="font-size:1.4cqw"><div style="font-size:1.55cqw"><b>1 · Assegurar</b>Aturar el grup, protegir la persona i comptar. Ningú queda sol.</div><i>→</i><div style="font-size:1.4cqw"><b>2 · Avisar</b>112 o PGHM +33 4 95 24 24 00. inReach SOS només sense cobertura.</div><i>→</i><div style="font-size:1.4cqw"><b>3 · Informar</b>Qui, on (coordenades), què, quants i condicions. En francès o anglès.</div><i>→</i><div style="font-size:1.4cqw"><b>4 · Esperar</b>Grup junt i abrigat; punt per a l’helicòpter.</div><i>→</i><div style="font-size:1.4cqw"><b>5 · Comunicar</b>Avisar l’oficina i l’assegurança; anotar-ho tot.</div></div>
+ <div class="cols c3" style="margin-top:1.6cqw;gap:1.6cqw">
+  <div class="box rv" style="font-size:1.75cqw"><h3>Contactes</h3>112 · PGHM Corse · Parc (reserves i informació) · refugis i gîtes · taxis · guia d’evacuació extern.</div>
+  <div class="box rv" style="font-size:1.75cqw"><h3>Comunicacions</h3>Mòbil per defecte; <b>inReach només sense cobertura</b> (SOS, missatges i SMS). Confirmació a l’oficina a l’arribada de cada refugi, abans de les 18:00.</div>
+  <div class="box rv" style="font-size:1.75cqw"><h3>Cobertura inestable</h3>Ortu, Carrozzu, Tighjettu, Ciottulu, Manganu i L’Onda. Capa ARCEP als mapes; el guia porta mapa en paper, brúixola i el track al mòbil.</div></div>
+ <p class="rv" style="margin:1.2cqw 0 0;font-size:1.4cqw"><a class="lk" href="../entrega-02/#emergencies" target="_blank" rel="noopener">Dossier: protocol d’emergència ↗</a> <a class="lk" href="../entrega-02/#logistica" target="_blank" rel="noopener">Contactes ↗</a> <a class="lk" href="../entrega-02/#material" target="_blank" rel="noopener">Material ↗</a></p>
+ <div class="notes" hidden><b>On és la informació per actuar.</b> A la secció «Protocol d’emergència i comunicacions»: cinc passos, assegurar, avisar, informar, esperar i comunicar. Avisem pel mòbil al 112 o al PGHM de Còrsega; només si no hi ha cobertura s’usa l’inReach. La cobertura és inestable a sis llocs, i per això als mapes hi ha la capa de cobertura i el guia porta mapa en paper, brúixola i el track descarregat. Els contactes són a la taula de logística. <b>Aquí puc obrir el dossier i mostrar-ho.</b></div>
+</section>
+
+<section class="slide dark" data-t="0:20 · Podria un guia conduir-ho?">
+ <p class="eb rv">Tancament</p>
+ <h2 class="rv">Podria un guia <em>preparar i conduir</em> aquest trekking?</h2>
+ <div class="cols c2" style="gap:1.6cqw;margin-top:1.8cqw">
+  <div class="box rv" style="font-size:1.9cqw"><ul><li>Itinerari, horaris i hores límit de cada etapa</li><li>Mapes, 22 GPX i waypoints en UTM</li><li>Càlcul de distàncies, desnivells i temps</li><li>Punts clau i riscos de cada dia</li></ul></div>
+  <div class="box rv" style="font-size:1.9cqw"><ul><li>Plans A, A+, B i C amb criteris d’activació</li><li>Llindars de decisió i principi de gestió</li><li>Logística, allotjaments, taxis i contactes</li><li>Abandonaments i protocol d’emergència</li></ul></div></div>
+ <p class="lead rv" style="margin-top:2.4cqw;color:var(--y)">Tot, al dossier tècnic. Preguntes?</p>
+ <p class="rv" style="margin-top:1.2cqw"><a class="lk" href="../entrega-02/" target="_blank" rel="noopener" style="background:var(--y);color:#2a1c00!important">Obre el dossier tècnic ↗</a></p>
+ <div class="notes" hidden>Responc a la pregunta del professorat: amb aquest dossier i aquesta explicació, un guia titulat té l’itinerari i els horaris, els mapes i els tracks, el càlcul de temps, els plans per cada etapa i quan activar-los, els llindars de decisió, la logística i els contactes, i el protocol per a abandonaments i emergències. Gràcies, i si teniu preguntes, endavant.</div>
+</section>
+</div>
+<button id="dbtn" type="button">Eines (D)</button>
+<div id="dp"><button class="x" type="button" id="dx">×</button><div class="t">Eines per compartir pantalla</div>
+<h3>Dossier tècnic del guia (Entrega 02)</h3>
+<a href="../entrega-02/" target="_blank" rel="noopener">Dossier web complet<small>Mapes interactius, plans i decisions</small></a>
+<a href="../entrega-02/#resum" target="_blank" rel="noopener">Calendari i resum de les etapes</a>
+<a href="../entrega-02/#mapa" target="_blank" rel="noopener">Mapa interactiu<small>Plans A, A+ i C · capa de cobertura ARCEP · previsió Windy</small></a>
+<a href="../entrega-02/#d4" target="_blank" rel="noopener">Fitxa d’una etapa (dia 4)<small>Taula de punts, hores límit, plans i mapa</small></a>
+<a href="../entrega-02/#principi" target="_blank" rel="noopener">Principi de gestió i criteris de decisió</a>
+<a href="../entrega-02/#llindars" target="_blank" rel="noopener">Llindars de decisió</a>
+<a href="../entrega-02/#plansc" target="_blank" rel="noopener">Plans C · resum i taxis</a>
+<a href="../entrega-02/#logistica" target="_blank" rel="noopener">Logística, reserves i contactes</a>
+<a href="../entrega-02/#emergencies" target="_blank" rel="noopener">Protocol d’emergència i comunicacions</a>
+<a href="../entrega-02/#perills" target="_blank" rel="noopener">Detecció de perills</a>
+<h3>Tracks i dades</h3>
+<a href="../entrega-02/#gpx" target="_blank" rel="noopener">Arxius GPX<small>22 fitxers: Pla A, A+, C i waypoints</small></a>
+<a href="../entrega-02/docs/Gonzalez_Albert_Entrega_02_GPX.zip" target="_blank" rel="noopener">Descarrega els 22 GPX (ZIP)</a>
+<a href="../entrega-02/#waypoints" target="_blank" rel="noopener">Waypoints en UTM 32T</a>
+<a href="../entrega-02/docs/Gonzalez_Albert_Entrega_02_Guia.pdf" target="_blank" rel="noopener">Dossier del guia en PDF<small>26 pàgines</small></a>
+<h3>Part comercial (Entrega 01)</h3>
+<a href="../entrega-01/" target="_blank" rel="noopener">Web de client</a>
+<a href="../entrega-01/docs/Gonzalez_Albert_Entrega_01_Client.pdf" target="_blank" rel="noopener">Dossier comercial en PDF<small>16 pàgines</small></a>
+</div>
+<div id="notes"><div class="in" id="nt"></div></div>
+<script>
+(function(){
+var S=[].slice.call(document.querySelectorAll('.slide')),i=0,notes=false,tmr=null,t0=0,hid=null;
+S.forEach(function(s,k){var p=document.createElement('div');p.className='pn';p.textContent=(k+1)+' / '+S.length;s.appendChild(p);if(!s.classList.contains('dark')&&!s.classList.contains('photo')){var lg=document.createElement('img');lg.className='tl';lg.src='img/logo_c.png';lg.alt='';s.appendChild(lg);var ft=document.createElement('div');ft.className='ft';ft.textContent='Trescamins · GR20 Nord';s.appendChild(ft)}});
+var hud=document.getElementById('hud');
+function wake(){hud.classList.remove('h');clearTimeout(hid);hid=setTimeout(function(){hud.classList.add('h')},3500)}
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach(function(s,k){s.classList.toggle('on',k===i)});
+ document.getElementById('cnt').textContent=(i+1)+'/'+S.length+' · '+(S[i].dataset.t||'');
+ document.getElementById('bar').style.width=((i+1)/S.length*100)+'%';
+ var nn=S[i].querySelector('.notes');document.getElementById('nt').innerHTML='<b>Guió:</b> '+(nn?nn.innerHTML:'');
+ try{history.replaceState(null,'','#'+(i+1))}catch(e){}wake()}
+function setNotes(v){notes=v;document.documentElement.style.setProperty('--nh',v?'26vh':'0px')}
+function fmt(ms){var s=Math.floor(ms/1000),m=Math.floor(s/60);s=s%60;return m+':'+(s<10?'0':'')+s}
+document.addEventListener('keydown',function(e){var k=e.key;if(e.target&&e.target.tagName==='INPUT'&&(k==='ArrowLeft'||k==='ArrowRight'||k===' '||k==='Home'||k==='End'))return;
+ if(k==='ArrowRight'||k==='PageDown'||k===' '||k==='Enter'){e.preventDefault();show(i+1)}
+ else if(k==='ArrowLeft'||k==='PageUp'||k==='Backspace'){e.preventDefault();show(i-1)}
+ else if(k==='Home')show(0);else if(k==='End')show(S.length-1);
+ else if(k==='n'||k==='N')setNotes(!notes);
+ else if(k==='f'||k==='F'){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen()}
+ else if(k==='t'||k==='T'){if(tmr){clearInterval(tmr);tmr=null;document.getElementById('tm').textContent=''}else{t0=Date.now();tmr=setInterval(function(){document.getElementById('tm').textContent='⏱ '+fmt(Date.now()-t0)+' / 10:00'},500)}wake()}
+});
+var dp=document.getElementById('dp');function tdp(v){dp.classList.toggle('on',typeof v==='boolean'?v:!dp.classList.contains('on'))}document.getElementById('dbtn').addEventListener('click',function(){tdp()});document.getElementById('dx').addEventListener('click',function(){tdp(false)});document.addEventListener('keydown',function(e){if(e.key==='d'||e.key==='D')tdp();else if(e.key==='Escape')tdp(false)});
+document.addEventListener('mousemove',wake);
+document.getElementById('stage').addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.calc,input,button,a'))return;var r=window.innerWidth;show(e.clientX<r*0.3?i-1:i+1)});
+window.addEventListener('hashchange',function(){var n=parseInt(location.hash.slice(1),10);if(!isNaN(n)&&n-1!==i)show(n-1)});
+var h=parseInt(location.hash.slice(1),10);show(isNaN(h)?0:h-1);
+})();
+</script></body></html>
